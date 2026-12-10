@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.vercel/
+.DS_Store
+*.tsbuildinfo
+
+# 캐릭터 등록부 (로컬 전용, 업로드 이미지에서 잘라낸 기준 이미지 포함)
+data/
+
+# 작업 중 의사결정·관찰 기록 (로컬 전용)
+docs/observations.md

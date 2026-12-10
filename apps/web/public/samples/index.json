@@ -1,0 +1,323 @@
+[
+  {
+    "id": "pepper-carrot-e06-strip-ko-ja",
+    "title": "Pepper&Carrot 6화 1–3쪽 세로 스트립 (한→일)",
+    "image": "/samples/pepper-carrot-e06-strip-ko.jpg",
+    "reference": "/samples/pepper-carrot-e06-strip-ja.jpg",
+    "result": "/samples/pepper-carrot-e06-strip-ko-ja.json",
+    "direction": "ko-ja",
+    "credits": "샘플: Pepper&Carrot 6화 「The Potion Contest」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 한국어 번역 Shikamaru \"initbar\" Yamamoto, 교정 Jihoon Kim. 일본어 번역 guruguru, 기여 Hồ Nhựt Châu. 타일 분할 검증을 위해 1–3쪽을 세로로 이어 붙였습니다(변형).",
+    "truth": "/samples/pepper-carrot-e06-strip.text.json",
+    "glossary": [
+      {
+        "source": "고수",
+        "target": "コリアンダー",
+        "note": "인물 이름"
+      },
+      {
+        "source": "사프란",
+        "target": "サフラン",
+        "note": "인물 이름"
+      },
+      {
+        "source": "칠미",
+        "target": "シチミ",
+        "note": "인물 이름"
+      },
+      {
+        "source": "후추",
+        "target": "ペッパー",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "코모나",
+        "target": "コモナ",
+        "note": "도시 이름"
+      },
+      {
+        "source": "당근",
+        "target": "キャロット",
+        "note": "주인공의 고양이 이름"
+      }
+    ],
+    "provenance": "입력: 공식 한국어판(원작은 프랑스어). 비교 대상: 공식 일본어판."
+  },
+  {
+    "id": "pepper-carrot-e06p04-ko-ja",
+    "title": "Pepper&Carrot 6화 4쪽 (한→일)",
+    "image": "/samples/pepper-carrot-e06p04-ko.jpg",
+    "reference": "/samples/pepper-carrot-e06p04-ja.jpg",
+    "result": "/samples/pepper-carrot-e06p04-ko-ja.json",
+    "direction": "ko-ja",
+    "credits": "샘플: Pepper&Carrot 6화 「The Potion Contest」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 한국어 번역 Shikamaru \"initbar\" Yamamoto, 교정 Jihoon Kim. 일본어 번역 guruguru, 기여 Hồ Nhựt Châu. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e06p04.text.json",
+    "glossary": [
+      {
+        "source": "고수",
+        "target": "コリアンダー",
+        "note": "인물 이름"
+      },
+      {
+        "source": "사프란",
+        "target": "サフラン",
+        "note": "인물 이름"
+      },
+      {
+        "source": "칠미",
+        "target": "シチミ",
+        "note": "인물 이름"
+      },
+      {
+        "source": "후추",
+        "target": "ペッパー",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "코모나",
+        "target": "コモナ",
+        "note": "도시 이름"
+      },
+      {
+        "source": "당근",
+        "target": "キャロット",
+        "note": "주인공의 고양이 이름"
+      }
+    ],
+    "provenance": "입력: 공식 한국어판(원작은 프랑스어). 비교 대상: 공식 일본어판."
+  },
+  {
+    "id": "pepper-carrot-e06p04-en-ko",
+    "title": "Pepper&Carrot 6화 4쪽 (영→한)",
+    "image": "/samples/pepper-carrot-e06p04-en.jpg",
+    "reference": "/samples/pepper-carrot-e06p04-ko.jpg",
+    "result": "/samples/pepper-carrot-e06p04-en-ko.json",
+    "direction": "en-ko",
+    "credits": "샘플: Pepper&Carrot 6화 「The Potion Contest」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 영어 번역 Alex Gryson. 한국어 번역 Shikamaru \"initbar\" Yamamoto, 교정 Jihoon Kim. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e06p04.text.json",
+    "glossary": [
+      {
+        "source": "Coriander",
+        "target": "고수",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Saffron",
+        "target": "사프란",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Shichimi",
+        "target": "칠미",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Pepper",
+        "target": "후추",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "Komona",
+        "target": "코모나",
+        "note": "도시 이름"
+      },
+      {
+        "source": "Carrot",
+        "target": "당근",
+        "note": "주인공의 고양이 이름"
+      }
+    ],
+    "provenance": "입력: 공식 영어판(Alex Gryson 번역, 원작은 프랑스어). 비교 대상: 공식 한국어판."
+  },
+  {
+    "id": "pepper-carrot-e16p02-ko-ja",
+    "title": "Pepper&Carrot 16화 2쪽 (한→일) · 여러 인물 대화",
+    "image": "/samples/pepper-carrot-e16p02-ko.jpg",
+    "reference": "/samples/pepper-carrot-e16p02-ja.jpg",
+    "result": "/samples/pepper-carrot-e16p02-ko-ja.json",
+    "direction": "ko-ja",
+    "credits": "샘플: Pepper&Carrot 16화 「The Sage of the Mountain」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 한국어 번역 Jihoon Kim, Shikamaru \"initbar\" Yamamoto, Hongpyo Jang, 기여 GunChleoc, Hồ Nhựt Châu. 일본어 번역 guruguru, 기여 Hồ Nhựt Châu. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e16p02.text.json",
+    "glossary": [
+      {
+        "source": "고수",
+        "target": "コリアンダー",
+        "note": "인물 이름"
+      },
+      {
+        "source": "사프란",
+        "target": "サフラン",
+        "note": "인물 이름"
+      },
+      {
+        "source": "칠미",
+        "target": "シチミ",
+        "note": "인물 이름"
+      },
+      {
+        "source": "후추",
+        "target": "ペッパー",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "코모나",
+        "target": "コモナ",
+        "note": "도시 이름"
+      },
+      {
+        "source": "당근",
+        "target": "キャロット",
+        "note": "주인공의 고양이 이름"
+      },
+      {
+        "source": "백리향",
+        "target": "タイム",
+        "note": "인물 이름 (후추의 대모)"
+      }
+    ],
+    "provenance": "입력: 공식 한국어판(원작은 프랑스어). 비교 대상: 공식 일본어판."
+  },
+  {
+    "id": "pepper-carrot-e16p03-ko-ja",
+    "title": "Pepper&Carrot 16화 3쪽 (한→일) · 여러 인물 대화",
+    "image": "/samples/pepper-carrot-e16p03-ko.jpg",
+    "reference": "/samples/pepper-carrot-e16p03-ja.jpg",
+    "result": "/samples/pepper-carrot-e16p03-ko-ja.json",
+    "direction": "ko-ja",
+    "credits": "샘플: Pepper&Carrot 16화 「The Sage of the Mountain」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 한국어 번역 Jihoon Kim, Shikamaru \"initbar\" Yamamoto, Hongpyo Jang, 기여 GunChleoc, Hồ Nhựt Châu. 일본어 번역 guruguru, 기여 Hồ Nhựt Châu. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e16p03.text.json",
+    "glossary": [
+      {
+        "source": "고수",
+        "target": "コリアンダー",
+        "note": "인물 이름"
+      },
+      {
+        "source": "사프란",
+        "target": "サフラン",
+        "note": "인물 이름"
+      },
+      {
+        "source": "칠미",
+        "target": "シチミ",
+        "note": "인물 이름"
+      },
+      {
+        "source": "후추",
+        "target": "ペッパー",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "코모나",
+        "target": "コモナ",
+        "note": "도시 이름"
+      },
+      {
+        "source": "당근",
+        "target": "キャロット",
+        "note": "주인공의 고양이 이름"
+      },
+      {
+        "source": "백리향",
+        "target": "タイム",
+        "note": "인물 이름 (후추의 대모)"
+      }
+    ],
+    "provenance": "입력: 공식 한국어판(원작은 프랑스어). 비교 대상: 공식 일본어판."
+  },
+  {
+    "id": "pepper-carrot-e16p02-en-ko",
+    "title": "Pepper&Carrot 16화 2쪽 (영→한) · 여러 인물 대화",
+    "image": "/samples/pepper-carrot-e16p02-en.jpg",
+    "reference": "/samples/pepper-carrot-e16p02-ko.jpg",
+    "result": "/samples/pepper-carrot-e16p02-en-ko.json",
+    "direction": "en-ko",
+    "credits": "샘플: Pepper&Carrot 16화 「The Sage of the Mountain」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 영어 번역 Alex Gryson, 교정 Irina. 한국어 번역 Jihoon Kim, Shikamaru \"initbar\" Yamamoto, Hongpyo Jang, 기여 GunChleoc, Hồ Nhựt Châu. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e16p02.text.json",
+    "glossary": [
+      {
+        "source": "Coriander",
+        "target": "고수",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Saffron",
+        "target": "사프란",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Shichimi",
+        "target": "칠미",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Pepper",
+        "target": "후추",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "Komona",
+        "target": "코모나",
+        "note": "도시 이름"
+      },
+      {
+        "source": "Carrot",
+        "target": "당근",
+        "note": "주인공의 고양이 이름"
+      },
+      {
+        "source": "Thyme",
+        "target": "백리향",
+        "note": "인물 이름 (후추의 대모)"
+      }
+    ],
+    "provenance": "입력: 공식 영어판(Alex Gryson 번역, 원작은 프랑스어). 비교 대상: 공식 한국어판."
+  },
+  {
+    "id": "pepper-carrot-e16p03-en-ko",
+    "title": "Pepper&Carrot 16화 3쪽 (영→한) · 윗사람과 아랫사람",
+    "image": "/samples/pepper-carrot-e16p03-en.jpg",
+    "reference": "/samples/pepper-carrot-e16p03-ko.jpg",
+    "result": "/samples/pepper-carrot-e16p03-en-ko.json",
+    "direction": "en-ko",
+    "credits": "샘플: Pepper&Carrot 16화 「The Sage of the Mountain」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 영어 번역 Alex Gryson, 교정 Irina. 한국어 번역 Jihoon Kim, Shikamaru \"initbar\" Yamamoto, Hongpyo Jang, 기여 GunChleoc, Hồ Nhựt Châu. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+    "truth": "/samples/pepper-carrot-e16p03.text.json",
+    "glossary": [
+      {
+        "source": "Coriander",
+        "target": "고수",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Saffron",
+        "target": "사프란",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Shichimi",
+        "target": "칠미",
+        "note": "인물 이름"
+      },
+      {
+        "source": "Pepper",
+        "target": "후추",
+        "note": "주인공 이름"
+      },
+      {
+        "source": "Komona",
+        "target": "코모나",
+        "note": "도시 이름"
+      },
+      {
+        "source": "Carrot",
+        "target": "당근",
+        "note": "주인공의 고양이 이름"
+      },
+      {
+        "source": "Thyme",
+        "target": "백리향",
+        "note": "인물 이름 (후추의 대모)"
+      }
+    ],
+    "provenance": "입력: 공식 영어판(Alex Gryson 번역, 원작은 프랑스어). 비교 대상: 공식 한국어판."
+  }
+]

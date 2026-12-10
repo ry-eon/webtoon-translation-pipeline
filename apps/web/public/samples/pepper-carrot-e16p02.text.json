@@ -1,0 +1,49 @@
+{
+ "ko": [
+  "개인적으로, 나는 아무리 친한 친구라도 중재를 도와주지는 않아. 이런 일은 항상 끝이 안 좋단 말이야.",
+  "이건 네가 알아서 해결해야 할 부분이야.",
+  "ㅈ-제발 사프란...",
+  "정말 대모들한테서 배우는 게 없어, 그 분들이 하는 일이라곤 내 집에 눌러앉아서, 자기들 관절 삐걱대는 거 투덜거리고 뭐만 하면 소리 지르는 거 밖에 없어...",
+  "야, 넌 마녀잖아, 마녀답게 좀 행동해!",
+  "당당하게!",
+  "그냥 가서 말 해봐!",
+  "정말 나랑 같이 가서 얘기하는 거 못 도와주겠어 ...?",
+  "그래, 그래! 그럼 너랑 같이 가서 한 번 얘기 해 보지 뭐."
+ ],
+ "ja": [
+  "私は仲介はしないわ 友達相手でもそうよ そういうことは 上手くいかないのだから",
+  "これはあなた自身で やるべきことだと 私は思うのよ",
+  "でもお願い サフラン...",
+  "教母様たちから何も学べてないの 私の家を占拠して 老骨が痛むと文句を言うばかりで 私が何をしても叱ってくるし...",
+  "お聞きなさい あなたは 魔女よ 魔女らしくするの!",
+  "大人らしく!",
+  "直接話をなさい!",
+  "一緒に来て 話をしてくれる？ お願いだから... ?",
+  "もう、仕方ないわね! 一緒に行って 話をつけることにするわ"
+ ],
+ "en": [
+  "Personally, I don't get involved with mediating, not even for a friend. That kind of thing always ends badly.",
+  "This is something you need to handle on your own.",
+  "P-please Saffron...",
+  "I'm not learning anything with my godmothers, all they do is take over my home, complain about their old creaky bones and shout at me no matter what I do...",
+  "Listen, you're a witch start acting like one!",
+  "Like a big girl!",
+  "Talk to them straight!",
+  "You really can't come and help me talk to them about it ... ?",
+  "Alright, alright! I suppose I can come with you and talk to them about it."
+ ],
+ "order": {
+  "ko": [
+   1,
+   0,
+   2,
+   3,
+   7,
+   4,
+   6,
+   5,
+   8
+  ]
+ },
+ "order_source": "Claude 가 쪽을 읽고 붙인 읽는 순서 라벨 (원본 블록 번호의 나열, 사람 검수 전). 새 소리 효과음(짹짹)끼리의 순서는 임의다."
+}

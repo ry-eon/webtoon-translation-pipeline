@@ -1,0 +1,2314 @@
+{
+  "schema": "webtoon-pipeline-result/v1",
+  "createdAt": "2026-12-06T13:03:17.022Z",
+  "image": {
+    "name": "Pepper&Carrot 6화 4쪽 (영→한)",
+    "width": 1200,
+    "height": 1660,
+    "src": "/samples/pepper-carrot-e06p04-en.jpg"
+  },
+  "direction": "en-ko",
+  "detection": {
+    "model": {
+      "id": "ogkalu/comic-text-and-bubble-detector",
+      "file": "detector.onnx",
+      "license": "Apache-2.0"
+    },
+    "image": {
+      "width": 1200,
+      "height": 1660
+    },
+    "params": {
+      "conf": 0.4,
+      "tile_ratio": 1.5,
+      "overlap": 0.25,
+      "iou": 0.5
+    },
+    "tiles": [
+      {
+        "index": 0,
+        "y0": 0,
+        "y1": 1660
+      }
+    ],
+    "boxes": [
+      {
+        "id": "d0",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9037,
+        "x1": 865.2,
+        "y1": 3.6,
+        "x2": 1144.3,
+        "y2": 208.2,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d1",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9267,
+        "x1": 607.5,
+        "y1": 4.7,
+        "x2": 842.4,
+        "y2": 207.9,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d2",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9124,
+        "x1": 46.4,
+        "y1": 5.7,
+        "x2": 361.5,
+        "y2": 209.6,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d3",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.7193,
+        "x1": 375.6,
+        "y1": 9.7,
+        "x2": 597.9,
+        "y2": 213.4,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d4",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.4708,
+        "x1": 377.5,
+        "y1": 12.7,
+        "x2": 601.4,
+        "y2": 115.1,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d5",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.961,
+        "x1": 606.4,
+        "y1": 14.8,
+        "x2": 839,
+        "y2": 181.6,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d6",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9557,
+        "x1": 896.2,
+        "y1": 16.4,
+        "x2": 1108.3,
+        "y2": 183.3,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d7",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.8878,
+        "x1": 379,
+        "y1": 17,
+        "x2": 600,
+        "y2": 113.5,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d8",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9636,
+        "x1": 45.7,
+        "y1": 18,
+        "x2": 353.2,
+        "y2": 181.9,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d9",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.6943,
+        "x1": 375.9,
+        "y1": 127.4,
+        "x2": 591.5,
+        "y2": 211.5,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d10",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.8006,
+        "x1": 431.1,
+        "y1": 137,
+        "x2": 555.7,
+        "y2": 181.6,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d11",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9614,
+        "x1": 92.2,
+        "y1": 740,
+        "x2": 290.4,
+        "y2": 843,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d12",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9456,
+        "x1": 111,
+        "y1": 748.8,
+        "x2": 268.6,
+        "y2": 814.2,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d13",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9563,
+        "x1": 295.2,
+        "y1": 811.9,
+        "x2": 540.6,
+        "y2": 912.8,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d14",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9535,
+        "x1": 316.1,
+        "y1": 829.3,
+        "x2": 521.9,
+        "y2": 892.8,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d15",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9001,
+        "x1": 452.7,
+        "y1": 977.6,
+        "x2": 704.7,
+        "y2": 1067.3,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d16",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9416,
+        "x1": 456.9,
+        "y1": 981.2,
+        "x2": 699.5,
+        "y2": 1045.4,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d17",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9611,
+        "x1": 777.8,
+        "y1": 981.5,
+        "x2": 1070.2,
+        "y2": 1107.9,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d18",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9673,
+        "x1": 186.6,
+        "y1": 984.8,
+        "x2": 412.2,
+        "y2": 1099.8,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d19",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9605,
+        "x1": 213.5,
+        "y1": 990.4,
+        "x2": 385.3,
+        "y2": 1081.4,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d20",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9538,
+        "x1": 811.5,
+        "y1": 994.4,
+        "x2": 1049,
+        "y2": 1078.7,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d21",
+        "cls": 0,
+        "label": "bubble",
+        "score": 0.9527,
+        "x1": 301.5,
+        "y1": 1122.9,
+        "x2": 462.2,
+        "y2": 1240,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d22",
+        "cls": 1,
+        "label": "text_bubble",
+        "score": 0.9488,
+        "x1": 319.4,
+        "y1": 1133.7,
+        "x2": 457.6,
+        "y2": 1220.9,
+        "merged_from_tiles": [
+          0
+        ]
+      },
+      {
+        "id": "d23",
+        "cls": 2,
+        "label": "text_free",
+        "score": 0.6151,
+        "x1": 713.9,
+        "y1": 1469,
+        "x2": 1151.4,
+        "y2": 1615.6,
+        "merged_from_tiles": [
+          0
+        ]
+      }
+    ],
+    "stats": {
+      "raw_boxes": 24,
+      "merged_boxes": 24
+    },
+    "timing_ms": {
+      "inference": 1427.9,
+      "merge": 0.65,
+      "decode": 42.3,
+      "total": 1477.3
+    }
+  },
+  "units": [
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 46.4,
+        "y1": 5.7,
+        "x2": 361.5,
+        "y2": 149.04000000000002
+      },
+      "textBox": {
+        "x1": 46.4,
+        "y1": 5.7,
+        "x2": 361.5,
+        "y2": 149.04000000000002
+      },
+      "score": 0.9124,
+      "pairing": "paired",
+      "detId": "d2#1",
+      "id": "b1",
+      "segment": 0,
+      "order": 0,
+      "orderSource": "vlm",
+      "geoOrder": 0,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 108.88,
+        "y1": 138.24,
+        "x2": 315.52000000000004,
+        "y2": 192.24
+      },
+      "textBox": {
+        "x1": 108.88,
+        "y1": 138.24,
+        "x2": 315.52000000000004,
+        "y2": 192.24
+      },
+      "score": 0.9124,
+      "pairing": "paired",
+      "detId": "d2#2",
+      "id": "b2",
+      "segment": 0,
+      "order": 1,
+      "orderSource": "vlm",
+      "geoOrder": 1,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 377.5,
+        "y1": 12.7,
+        "x2": 601.4,
+        "y2": 115.1
+      },
+      "textBox": {
+        "x1": 379,
+        "y1": 17,
+        "x2": 600,
+        "y2": 113.5
+      },
+      "score": 0.4708,
+      "pairing": "paired",
+      "detId": "d4",
+      "id": "b3",
+      "segment": 0,
+      "order": 2,
+      "orderSource": "vlm",
+      "geoOrder": 3
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 375.9,
+        "y1": 127.4,
+        "x2": 591.5,
+        "y2": 211.5
+      },
+      "score": 0.6943,
+      "pairing": "bubble_only",
+      "detId": "d9",
+      "id": "b4",
+      "segment": 0,
+      "order": 3,
+      "orderSource": "vlm",
+      "geoOrder": 2
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 607.5,
+        "y1": 4.7,
+        "x2": 842.4,
+        "y2": 162.64
+      },
+      "textBox": {
+        "x1": 607.5,
+        "y1": 4.7,
+        "x2": 842.4,
+        "y2": 162.64
+      },
+      "score": 0.9267,
+      "pairing": "paired",
+      "detId": "d1#1",
+      "id": "b5",
+      "segment": 0,
+      "order": 4,
+      "orderSource": "vlm",
+      "geoOrder": 4,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 653.08,
+        "y1": 149.79999999999998,
+        "x2": 809.3199999999999,
+        "y2": 205.44
+      },
+      "textBox": {
+        "x1": 653.08,
+        "y1": 149.79999999999998,
+        "x2": 809.3199999999999,
+        "y2": 205.44
+      },
+      "score": 0.9267,
+      "pairing": "paired",
+      "detId": "d1#2",
+      "id": "b6",
+      "segment": 0,
+      "order": 5,
+      "orderSource": "vlm",
+      "geoOrder": 5,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 876.5200000000001,
+        "y1": 8.6,
+        "x2": 1133.48,
+        "y2": 159.1
+      },
+      "textBox": {
+        "x1": 876.5200000000001,
+        "y1": 8.6,
+        "x2": 1133.48,
+        "y2": 159.1
+      },
+      "score": 0.9037,
+      "pairing": "paired",
+      "detId": "d0#1",
+      "id": "b7",
+      "segment": 0,
+      "order": 6,
+      "orderSource": "vlm",
+      "geoOrder": 6,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 949.5200000000001,
+        "y1": 146.2,
+        "x2": 1089.68,
+        "y2": 202.1
+      },
+      "textBox": {
+        "x1": 949.5200000000001,
+        "y1": 146.2,
+        "x2": 1089.68,
+        "y2": 202.1
+      },
+      "score": 0.9037,
+      "pairing": "paired",
+      "detId": "d0#2",
+      "id": "b8",
+      "segment": 0,
+      "order": 7,
+      "orderSource": "vlm",
+      "geoOrder": 7,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 92.2,
+        "y1": 740,
+        "x2": 290.4,
+        "y2": 843
+      },
+      "textBox": {
+        "x1": 111,
+        "y1": 748.8,
+        "x2": 268.6,
+        "y2": 814.2
+      },
+      "score": 0.9614,
+      "pairing": "paired",
+      "detId": "d11",
+      "id": "b9",
+      "segment": 0,
+      "order": 8,
+      "orderSource": "vlm",
+      "geoOrder": 8
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 295.2,
+        "y1": 811.9,
+        "x2": 540.6,
+        "y2": 912.8
+      },
+      "textBox": {
+        "x1": 316.1,
+        "y1": 829.3,
+        "x2": 521.9,
+        "y2": 892.8
+      },
+      "score": 0.9563,
+      "pairing": "paired",
+      "detId": "d13",
+      "id": "b10",
+      "segment": 0,
+      "order": 9,
+      "orderSource": "vlm",
+      "geoOrder": 9
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 186.6,
+        "y1": 984.8,
+        "x2": 412.2,
+        "y2": 1099.8
+      },
+      "textBox": {
+        "x1": 213.5,
+        "y1": 990.4,
+        "x2": 385.3,
+        "y2": 1081.4
+      },
+      "score": 0.9673,
+      "pairing": "paired",
+      "detId": "d18",
+      "id": "b11",
+      "segment": 0,
+      "order": 10,
+      "orderSource": "vlm",
+      "geoOrder": 10
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 301.5,
+        "y1": 1122.9,
+        "x2": 462.2,
+        "y2": 1240
+      },
+      "textBox": {
+        "x1": 319.4,
+        "y1": 1133.7,
+        "x2": 457.6,
+        "y2": 1220.9
+      },
+      "score": 0.9527,
+      "pairing": "paired",
+      "detId": "d21",
+      "id": "b12",
+      "segment": 0,
+      "order": 11,
+      "orderSource": "vlm",
+      "geoOrder": 14
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 452.7,
+        "y1": 977.6,
+        "x2": 704.7,
+        "y2": 1067.3
+      },
+      "textBox": {
+        "x1": 456.9,
+        "y1": 981.2,
+        "x2": 699.5,
+        "y2": 1045.4
+      },
+      "score": 0.9001,
+      "pairing": "paired",
+      "detId": "d15",
+      "id": "b13",
+      "segment": 0,
+      "order": 12,
+      "orderSource": "vlm",
+      "geoOrder": 11
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 813.84,
+        "y1": 983.34,
+        "x2": 1034.1599999999999,
+        "y2": 1036.1599999999999
+      },
+      "textBox": {
+        "x1": 813.84,
+        "y1": 983.34,
+        "x2": 1034.1599999999999,
+        "y2": 1036.1599999999999
+      },
+      "score": 0.9611,
+      "pairing": "paired",
+      "detId": "d17#1",
+      "id": "b14",
+      "segment": 0,
+      "order": 13,
+      "orderSource": "vlm",
+      "geoOrder": 12,
+      "split": true
+    },
+    {
+      "kind": "bubble",
+      "box": {
+        "x1": 783.24,
+        "y1": 1031.99,
+        "x2": 1070.2,
+        "y2": 1105.6599999999999
+      },
+      "textBox": {
+        "x1": 783.24,
+        "y1": 1031.99,
+        "x2": 1070.2,
+        "y2": 1105.6599999999999
+      },
+      "score": 0.9611,
+      "pairing": "paired",
+      "detId": "d17#2",
+      "id": "b15",
+      "segment": 0,
+      "order": 14,
+      "orderSource": "vlm",
+      "geoOrder": 13,
+      "split": true
+    },
+    {
+      "kind": "free",
+      "box": {
+        "x1": 713.9,
+        "y1": 1469,
+        "x2": 1151.4,
+        "y2": 1615.6
+      },
+      "textBox": {
+        "x1": 713.9,
+        "y1": 1469,
+        "x2": 1151.4,
+        "y2": 1615.6
+      },
+      "score": 0.6151,
+      "pairing": "free",
+      "detId": "d23",
+      "id": "b16",
+      "segment": 0,
+      "order": 15,
+      "orderSource": "vlm",
+      "geoOrder": 15
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "y0": 0,
+      "y1": 1660,
+      "ambiguous": true
+    }
+  ],
+  "ocr": [
+    {
+      "id": "b1",
+      "text": "All the way from the great Technologist's Union,\nit's an honor to welcome the ravishing and ingenious",
+      "type": "dialogue",
+      "altText": "All the way from the great Technologist's Union, it's an honor to welcome the ravishing and ingenious",
+      "agreement": 1,
+      "truth": "All the way from the great Technologist's Union, it's an honor to welcome the ravishing and ingenious",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 1,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b2",
+      "text": "Coriander!",
+      "type": "dialogue",
+      "tone": "shout",
+      "altText": "Coriander!",
+      "agreement": 1,
+      "truth": "Coriander!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 5,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b3",
+      "text": "…not to forget our local girl, Komona's very own witch",
+      "type": "dialogue",
+      "altText": "…not to forget our local girl, Komona's very own witch",
+      "agreement": 1,
+      "truth": "...not to forget our local girl, Komona's very own witch",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 2,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b4",
+      "text": "Saffron!",
+      "type": "dialogue",
+      "tone": "shout",
+      "altText": "Saffron!",
+      "agreement": 1,
+      "truth": "Saffron!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 6,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b5",
+      "text": "…Our third participant comes to us from the lands of the setting moons,",
+      "type": "dialogue",
+      "altText": "…Our third participant comes to us from the lands of the setting moons,\nShichimi!",
+      "agreement": 0.87,
+      "truth": "...Our third participant comes to us from the lands of the setting moons,",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 3,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b6",
+      "text": "Shichimi!",
+      "type": "dialogue",
+      "tone": "shout",
+      "altText": "Shichimi!",
+      "agreement": 1,
+      "truth": "Shichimi!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 7,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b7",
+      "text": "…and finally, our last participant, from the forest of Squirrel's End,",
+      "type": "dialogue",
+      "altText": "…and finally, our last participant, from the forest of Squirrel's End,\nPepper!",
+      "agreement": 0.9,
+      "truth": "...and finally, our last participant, from the forest of Squirrel's End,",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 4,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b8",
+      "text": "Pepper!",
+      "type": "dialogue",
+      "tone": "shout",
+      "altText": "Pepper!",
+      "agreement": 1,
+      "truth": "Pepper!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 8,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b9",
+      "text": "Let the games begin!",
+      "type": "dialogue",
+      "altText": "Let the games begin!",
+      "agreement": 1,
+      "truth": "Let the games begin!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 9,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "tail",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b10",
+      "text": "The vote will be by applaud-o-meter",
+      "type": "dialogue",
+      "altText": "The vote will be by applaud-o-meter",
+      "agreement": 1,
+      "truth": "The vote will be by applaud-o-meter",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 10,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "tail",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b11",
+      "text": "First up, Coriander's demonstration",
+      "type": "dialogue",
+      "altText": "First up, Coriander's demonstration",
+      "agreement": 1,
+      "truth": "First up, Coriander's demonstration",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 11,
+      "speaker": "p9",
+      "addressee": null,
+      "speakerBasis": "offscreen",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b12",
+      "text": "Ladies & Gentlemen...",
+      "type": "dialogue",
+      "altText": "Ladies & Gentlemen…",
+      "agreement": 1,
+      "truth": "Ladies & Gentlemen...",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 28,
+      "speaker": "p1",
+      "addressee": null,
+      "speakerBasis": "tail",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b13",
+      "text": "...fear death no more, thanks to my...",
+      "type": "dialogue",
+      "altText": "…fear death no more, thanks to my…",
+      "agreement": 1,
+      "truth": "...fear death no more, thanks to my...",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 12,
+      "speaker": "p1",
+      "addressee": null,
+      "speakerBasis": "content",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b14",
+      "text": "...Potion of",
+      "type": "dialogue",
+      "altText": "…Potion of",
+      "agreement": 1,
+      "truth": "...Potion of",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 13,
+      "speaker": "p1",
+      "addressee": null,
+      "speakerBasis": "content",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b15",
+      "text": "ZOMBIFICATION!",
+      "type": "dialogue",
+      "tone": "shout",
+      "altText": "ZOMBIFICATION!",
+      "agreement": 1,
+      "truth": "ZOMBIFICATION!",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 14,
+      "speaker": "p1",
+      "addressee": null,
+      "speakerBasis": "content",
+      "speakerForm": "f1"
+    },
+    {
+      "id": "b16",
+      "text": "Clap",
+      "type": "sfx",
+      "altText": "Clap",
+      "agreement": 1,
+      "truth": "Clap",
+      "cer": 0,
+      "cerRaw": 0,
+      "truthIndex": 0,
+      "speaker": null,
+      "addressee": null
+    }
+  ],
+  "ocrModel": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5"
+  },
+  "baseTimings": [
+    {
+      "stage": "detect",
+      "latencyMs": 1517,
+      "calls": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "stage": "ocr",
+      "latencyMs": 6009,
+      "calls": 2,
+      "inputTokens": 3977,
+      "outputTokens": 701,
+      "costUsd": 0.014964
+    },
+    {
+      "stage": "verify",
+      "latencyMs": 8315,
+      "calls": 2,
+      "inputTokens": 3980,
+      "outputTokens": 1042,
+      "costUsd": 0.03676
+    },
+    {
+      "stage": "order",
+      "latencyMs": 5797,
+      "calls": 1,
+      "inputTokens": 2697,
+      "outputTokens": 466,
+      "costUsd": 0.010054
+    },
+    {
+      "stage": "scene",
+      "latencyMs": 15244,
+      "calls": 3,
+      "inputTokens": 11407,
+      "outputTokens": 1715,
+      "costUsd": 0.039964
+    },
+    {
+      "stage": "voice",
+      "latencyMs": 7622,
+      "calls": 1,
+      "inputTokens": 2070,
+      "outputTokens": 618,
+      "costUsd": 0.01032
+    }
+  ],
+  "baseCalls": [
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 4868,
+      "usage": {
+        "inputTokens": 1863,
+        "outputTokens": 222
+      },
+      "costUsd": 0.005946,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is English. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b9\n[이미지]\nid: b10\n[이미지]\nid: b11\n[이미지]\nid: b12\n[이미지]\nid: b13\n[이미지]\nTranscribe these 5 region(s).",
+        "images": 5,
+        "response": "{\"items\":[{\"id\":\"b9\",\"text\":\"First up, Coriander's demonstration\",\"type\":\"dialogue\"},{\"id\":\"b10\",\"text\":\"...fear death no more, thanks to my...\",\"type\":\"dialogue\"},{\"id\":\"b11\",\"blocks\":[{\"text\":\"...Potion of\",\"type\":\"dialogue\",\"box\":[18,10,82,40]},{\"text\":\"ZOMBIFICATION!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[8,45,95,90]}]},{\"id\":\"b12\",\"text\":\"Ladies & Gentlemen...\",\"type\":\"dialogue\"},{\"id\":\"b13\",\"text\":\"Clap\",\"type\":\"sfx\"}]}"
+      }
+    },
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 5977,
+      "usage": {
+        "inputTokens": 2114,
+        "outputTokens": 479
+      },
+      "costUsd": 0.009018,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is English. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b1\n[이미지]\nid: b2\n[이미지]\nid: b3\n[이미지]\nid: b4\n[이미지]\nid: b5\n[이미지]\nid: b6\n[이미지]\nid: b7\n[이미지]\nid: b8\n[이미지]\nTranscribe these 8 region(s).",
+        "images": 8,
+        "response": "{\"items\":[{\"id\":\"b1\",\"blocks\":[{\"text\":\"All the way from the great Technologist's Union,\\nit's an honor to welcome the ravishing and ingenious\",\"type\":\"dialogue\",\"box\":[5,5,97,65]},{\"text\":\"Coriander!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[25,68,80,85]}]},{\"id\":\"b2\",\"text\":\"\",\"type\":\"none\"},{\"id\":\"b3\",\"text\":\"Saffron!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b4\",\"text\":\"…not to forget our local girl, Komona's very own witch\",\"type\":\"dialogue\"},{\"id\":\"b5\",\"blocks\":[{\"text\":\"…Our third participant comes to us from the lands of the setting moons,\",\"type\":\"dialogue\",\"box\":[5,3,95,72]},{\"text\":\"Shichimi!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[25,74,80,92]}]},{\"id\":\"b6\",\"blocks\":[{\"text\":\"…and finally, our last participant, from the forest of Squirrel's End,\",\"type\":\"dialogue\",\"box\":[10,8,90,70]},{\"text\":\"Pepper!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[35,72,75,90]}]},{\"id\":\"b7\",\"text\":\"Let the games begin!\",\"type\":\"dialogue\"},{\"id\":\"b8\",\"text\":\"The vote will be by applaud-o-meter\",\"type\":\"dialogue\"}]}"
+      }
+    },
+    {
+      "stage": "verify",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5",
+      "latencyMs": 3921,
+      "usage": {
+        "inputTokens": 2002,
+        "outputTokens": 260
+      },
+      "costUsd": 0.013208,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is English. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b9\n[이미지]\nid: b10\n[이미지]\nid: b11\n[이미지]\nid: b12\n[이미지]\nid: b13\n[이미지]\nid: b14\n[이미지]\nid: b15\n[이미지]\nid: b16\n[이미지]\nTranscribe these 8 region(s).",
+        "images": 8,
+        "response": "{\"items\":[{\"id\":\"b9\",\"text\":\"Let the games begin!\",\"type\":\"dialogue\"},{\"id\":\"b10\",\"text\":\"The vote will be by applaud-o-meter\",\"type\":\"dialogue\"},{\"id\":\"b11\",\"text\":\"First up, Coriander's demonstration\",\"type\":\"dialogue\"},{\"id\":\"b12\",\"text\":\"…fear death no more, thanks to my…\",\"type\":\"dialogue\"},{\"id\":\"b13\",\"text\":\"…Potion of\",\"type\":\"dialogue\"},{\"id\":\"b14\",\"text\":\"ZOMBIFICATION!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b15\",\"text\":\"Ladies & Gentlemen…\",\"type\":\"dialogue\"},{\"id\":\"b16\",\"text\":\"Clap\",\"type\":\"sfx\"}]}"
+      }
+    },
+    {
+      "stage": "verify",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5",
+      "latencyMs": 8290,
+      "usage": {
+        "inputTokens": 1978,
+        "outputTokens": 782
+      },
+      "costUsd": 0.023552,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is English. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b1\n[이미지]\nid: b2\n[이미지]\nid: b3\n[이미지]\nid: b4\n[이미지]\nid: b5\n[이미지]\nid: b6\n[이미지]\nid: b7\n[이미지]\nid: b8\n[이미지]\nTranscribe these 8 region(s).",
+        "images": 8,
+        "response": "{\"items\":[{\"id\":\"b1\",\"text\":\"All the way from the great Technologist's Union, it's an honor to welcome the ravishing and ingenious\",\"type\":\"dialogue\"},{\"id\":\"b2\",\"text\":\"Coriander!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b3\",\"text\":\"Saffron!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b4\",\"text\":\"…not to forget our local girl, Komona's very own witch\",\"type\":\"dialogue\"},{\"id\":\"b5\",\"blocks\":[{\"text\":\"…Our third participant comes to us from the lands of the setting moons,\",\"type\":\"dialogue\",\"box\":[12,5,90,75]},{\"text\":\"Shichimi!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[36,76,70,96]}]},{\"id\":\"b6\",\"text\":\"Shichimi!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b7\",\"blocks\":[{\"text\":\"…and finally, our last participant, from the forest of Squirrel's End,\",\"type\":\"dialogue\",\"box\":[10,5,92,78]},{\"text\":\"Pepper!\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[38,80,68,98]}]},{\"id\":\"b8\",\"text\":\"Pepper!\",\"type\":\"dialogue\",\"tone\":\"shout\"}]}"
+      }
+    },
+    {
+      "stage": "order",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 5761,
+      "usage": {
+        "inputTokens": 2697,
+        "outputTokens": 466
+      },
+      "costUsd": 0.010054,
+      "trace": {
+        "system": "You determine the reading order of text regions in a comic page or webtoon strip. The image has red numbered boxes; each number is a region id.\n\nRead the way a reader of this comic would: panel by panel, top to bottom, and within a panel left to right. Finish all regions in one panel before moving to the next. Within a panel, a bubble that is higher generally comes first; use bubble tails and who is speaking to settle ties.\n\nA proposed order based only on box coordinates is given. Change it only where the panel layout shows it is wrong.\n\nReturn only JSON: {\"order\":[\"1\",\"2\",...],\"changed\":true|false,\"reason\":\"short reason, or empty\"} containing every id exactly once.",
+        "user": "[이미지]\nProposed order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16",
+        "images": 1,
+        "response": "{\"order\":[\"1\",\"2\",\"4\",\"3\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\",\"15\",\"12\",\"13\",\"14\",\"16\"],\"changed\":true,\"reason\":\"Box 4 ('...not to forget our local girl') leads into 3 ('Saffron!') in the second panel. In the bottom-left panel, 15 ('Ladies & Gentlemen...') follows 11 and comes before 12 in the next panel.\"}"
+      }
+    },
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 3589,
+      "usage": {
+        "inputTokens": 1986,
+        "outputTokens": 263
+      },
+      "costUsd": 0.006602,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is Korean. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b9\n[이미지]\nid: b10\n[이미지]\nid: b11\n[이미지]\nid: b12\n[이미지]\nid: b13\n[이미지]\nid: b14\n[이미지]\nid: b15\n[이미지]\nTranscribe these 7 region(s).",
+        "images": 7,
+        "response": "{\"items\":[{\"id\":\"b9\",\"text\":\"이제 대회를\\n시작하겠습니다!\",\"type\":\"dialogue\"},{\"id\":\"b10\",\"text\":\"박수 갈채를 가장 많이 받은 참가자가 우승합니다\",\"type\":\"dialogue\"},{\"id\":\"b11\",\"text\":\"먼저, 고수 씨의 시범입니다.\",\"type\":\"dialogue\"},{\"id\":\"b12\",\"text\":\"… 죽음이여 물렀거라, 소개합니다…\",\"type\":\"dialogue\"},{\"id\":\"b13\",\"text\":\"…좀비의 포션!\",\"type\":\"dialogue\"},{\"id\":\"b14\",\"text\":\"신사 숙녀 여러분…\",\"type\":\"dialogue\"},{\"id\":\"b15\",\"text\":\"짝짝\",\"type\":\"sfx\"}]}"
+      },
+      "note": "참조 번역본"
+    },
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 4038,
+      "usage": {
+        "inputTokens": 2025,
+        "outputTokens": 334
+      },
+      "costUsd": 0.00739,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is Korean. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b1\n[이미지]\nid: b2\n[이미지]\nid: b3\n[이미지]\nid: b4\n[이미지]\nid: b5\n[이미지]\nid: b6\n[이미지]\nid: b7\n[이미지]\nid: b8\n[이미지]\nTranscribe these 8 region(s).",
+        "images": 8,
+        "response": "{\"items\":[{\"id\":\"b1\",\"text\":\"위대한 기술자 연합에서 온,\\n매혹적이고 천재적인\",\"type\":\"dialogue\"},{\"id\":\"b2\",\"text\":\"고수!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b3\",\"text\":\"… 우리\\n코모나 시의 마녀도\\n잊지 않았겠죠,\",\"type\":\"dialogue\"},{\"id\":\"b4\",\"text\":\"사프란!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b5\",\"text\":\"… 세번째 참가자는\\n달이 지는 땅에서 온\",\"type\":\"dialogue\"},{\"id\":\"b6\",\"text\":\"칠미!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b7\",\"text\":\"… 그리고 마지막 참가자,\\n다람쥐 꼬리 숲에서 온\",\"type\":\"dialogue\"},{\"id\":\"b8\",\"text\":\"후추!\",\"type\":\"dialogue\",\"tone\":\"shout\"}]}"
+      },
+      "note": "참조 번역본"
+    },
+    {
+      "stage": "scene",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 8943,
+      "usage": {
+        "inputTokens": 3248,
+        "outputTokens": 952
+      },
+      "costUsd": 0.016016,
+      "trace": {
+        "system": "You find the characters in one scene of a comic or webtoon and match them against the work's character registry. Work from the pictures only: you are not given the dialogue, and you should not use text in the image to decide who someone is.\n\nThe registry is listed under <registry>. A registered character keeps the same id (p1, p2, …) for the whole work and may have several forms (f1, f2, …): the same person at another age, before and after a time regression, in disguise, transformed. Reference images, each labelled with its character id and form id, are shown before the scene image.\n\nFor each individual character visible in the scene:\n- If they are the same character as a reference image (face, hair, clothing, body shape, species), report that id and the form they are in, with \"match\":\"known\". \"confidence\" is \"high\" when the appearance clearly matches, otherwise \"low\".\n- If they are not in the registry, report a temporary id (new1, new2, …) with \"match\":\"new\", a short visual \"label\" in Korean (for example \"갈색 모자 마녀\") and a one-line \"description\" in Korean of stable features (appearance, apparent role), not what they happen to be doing here.\n- If a character resembles a registered one but you are not sure they are the same (different age, outfit or hairstyle), still report them as new and put the registered id in \"maybe\". A person will decide. Merging two different characters is worse than a duplicate, because it mixes their voices in every later translation.\n- \"appearances\": one box per place the character is drawn, [x1, y1, x2, y2] as percentages of the scene image width and height, tight around head and upper body. A page with several panels usually has several appearances of the same character; list each one, the clearest first. These boxes are drawn on the image to decide which character each speech bubble belongs to, so a box must contain that character and not a neighbour.\nList individuals who speak or could plausibly speak later, including animals and creatures that are characters. Do not list crowds, places or objects, and do not list a figure drawn so small that the crop could not be used to recognise them again (a distant figure in a wide shot); they will be registered when they appear at a usable size.\n\nReturn only JSON: {\"characters\":[{\"id\":\"p1\",\"form\":\"f1\",\"match\":\"known\",\"confidence\":\"high\",\"appearances\":[[10,5,30,40],[60,55,80,90]]},{\"id\":\"new1\",\"match\":\"new\",\"maybe\":null,\"label\":\"...\",\"description\":\"...\",\"appearances\":[[55,10,80,50]]}]}. Return {\"characters\":[]} when the scene has no characters.",
+        "user": "<registry>\n(empty: every character in this scene is new)\n</registry>\nScene image:\n[이미지]",
+        "images": 1,
+        "response": "{\"characters\":[{\"id\":\"new1\",\"match\":\"new\",\"maybe\":null,\"label\":\"곱슬머리 갈색 피부 마녀\",\"description\":\"갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더\",\"appearances\":[[4,12,28,43],[4,66,38,96]]},{\"id\":\"new2\",\"match\":\"new\",\"maybe\":null,\"label\":\"회청색 수탉\",\"description\":\"코리앤더의 어깨 옆에 있는 푸른 회색 깃털의 수탉 같은 새 동물\",\"appearances\":[[4,26,12,38]]},{\"id\":\"new3\",\"match\":\"new\",\"maybe\":null,\"label\":\"주황 머리 마녀\",\"description\":\"붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란\",\"appearances\":[[18,10,36,43]]},{\"id\":\"new4\",\"match\":\"new\",\"maybe\":null,\"label\":\"흰 털 고양이\",\"description\":\"사프란의 곁에 있는 푸른 눈의 털이 풍성한 흰 고양이\",\"appearances\":[[19,33,33,43]]},{\"id\":\"new5\",\"match\":\"new\",\"maybe\":null,\"label\":\"금발 여우 귀 소녀\",\"description\":\"짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미\",\"appearances\":[[38,13,56,43]]},{\"id\":\"new6\",\"match\":\"new\",\"maybe\":null,\"label\":\"주황 여우\",\"description\":\"시치미가 안고 있는 주황색 작은 여우\",\"appearances\":[[43,28,55,37]]},{\"id\":\"new7\",\"match\":\"new\",\"maybe\":null,\"label\":\"갈색 두루마리 모자 마녀\",\"description\":\"긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼\",\"appearances\":[[55,12,70,43]]},{\"id\":\"new8\",\"match\":\"new\",\"maybe\":null,\"label\":\"주황 줄무늬 고양이\",\"description\":\"페퍼 곁의 주황색 줄무늬 고양이\",\"appearances\":[[59,34,70,43]]},{\"id\":\"new9\",\"match\":\"new\",\"maybe\":null,\"label\":\"콧수염 사회자\",\"description\":\"중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\",\"appearances\":[[63,45,76,58]]},{\"id\":\"new10\",\"match\":\"new\",\"maybe\":null,\"label\":\"노란 새\",\"description\":\"큰 부리와 한 쪽 눈이 도드라지는 노란 작은 새, 좀비 물약 시연 대상\",\"appearances\":[[63,68,92,92],[27,82,38,93]]}]}"
+      }
+    },
+    {
+      "stage": "scene",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 2367,
+      "usage": {
+        "inputTokens": 3343,
+        "outputTokens": 9
+      },
+      "costUsd": 0.006776,
+      "trace": {
+        "system": "You check a comic or webtoon page for lettering that a text detector missed. Red numbered boxes mark the text regions already found. Your only job is to list legible lettering that is NOT inside any red box.\n\nLook specifically for what detectors miss: small standalone marks such as \"!!!\" or \"?!\", hand-drawn sound effects worked into the artwork, small asides written beside a character, and text on signs or banners. Go panel by panel. Do not list text that is inside a red box or only partly outside one, signatures, page numbers, or texture that merely resembles writing.\n\nFor each item give \"text\" (exactly as written, not translated), \"type\" (\"sfx\", \"dialogue\", \"thought\", \"narration\" or \"other\") and \"box\": [x1, y1, x2, y2] as percentages of the image width and height, tight around the lettering.\n\nReturn only JSON: {\"items\":[{\"text\":\"!!!\",\"type\":\"sfx\",\"box\":[40,22,46,27]}]}. Return {\"items\":[]} when nothing was missed; that is the usual answer.",
+        "user": "[이미지]",
+        "images": 1,
+        "response": "{\"items\":[]}"
+      }
+    },
+    {
+      "stage": "scene",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 6186,
+      "usage": {
+        "inputTokens": 4816,
+        "outputTokens": 754
+      },
+      "costUsd": 0.017172,
+      "trace": {
+        "system": "You decide who each piece of text in a comic or webtoon scene belongs to, so that a translator can give every character the right voice. The scene image carries two kinds of marks:\n- red numbered boxes: text regions. Their transcriptions (English) and a first guess at their type are listed under <regions>.\n- blue boxes labelled with a character id (p1, p2, …): where each character was found in this scene. The characters are described under <cast>.\n\nDo five things.\n\n1. Speakers. For every numbered region, say which character it belongs to and, when it is clear, who they are addressing. Decide from the picture first: follow the bubble's tail to a blue box, then use distance and which panel the bubble is in. Use the content of the line only when the picture does not settle it. A character listed under <cast> as \"not located in this scene\" may still speak from off-panel. Record how you decided in \"basis\": \"tail\" (the tail points at the character), \"position\" (no clear tail, nearest character in the same panel), \"content\" (decided from what the line says), \"offscreen\" (the speaker is not drawn in the panel). If you cannot tell, use null rather than guessing; a wrong speaker does more damage to the translation than a missing one.\n\n2. Type. Confirm or correct each region's type now that you can see the whole scene:\n- \"dialogue\": spoken aloud. \"thought\": inner thoughts or monologue; it has a speaker (the thinker) and no addressee.\n- \"narration\": caption or narration. When a character narrates in the first person, that character is the speaker; an impersonal narrator has speaker null.\n- \"sfx\": sound effect. A sound a character makes (scream, sigh, laugh, a blow they land) has that character as speaker; an environmental sound has speaker null.\n- \"system\": system window, status screen or notification; speaker null. \"other\": signs, labels, titles; speaker null.\n\n3. Names. Report a character's name only when a line in this scene establishes it: someone addresses them, introduces them, or they name themselves. Quote that line as \"evidence\". Place names, event names and group names are not character names, and a word a character shouts is not that character's name. When the message has <known_terms>, use it: a term noted there as a place is never a character name, and a term noted as a character's name may be used once the scene shows which character it is (quote the line, or write \"known_terms\" as the evidence when the picture alone makes it certain, such as the protagonist). Skip characters whose name is already known.\n\n4. Same person, another form. If the dialogue or <work_notes> shows that a character marked as new is in fact a registered character in another form (younger self, disguise, after a regression), report it under \"same_as\" with the quoted evidence. Do not guess from looks alone.\n\n5. Box check. A blue box is wrong when it does not contain the character it is labelled with: it covers background, a gutter between panels, or a different character from the one described under <cast>. List the labels of wrong boxes under \"bad_boxes\". A label such as \"p1#2\" is the second place the same character p1 was found.\n\nAlso list under \"unboxed_text\" any legible text that is not inside a red box (the detector may have missed it), with its approximate centre as percentages of the image width and height and its \"type\" (usually \"sfx\" for hand-drawn sound effects, or \"dialogue\", \"thought\", \"narration\", \"other\"). Ignore signatures and page numbers, and do not list text that is only partly outside a red box. Usually this list is empty.\n\nReturn only JSON: {\"speakers\":[{\"n\":\"1\",\"speaker\":\"p1\",\"to\":\"p2\",\"basis\":\"tail\",\"type\":\"dialogue\"}],\"names\":[{\"id\":\"p2\",\"name\":\"...\",\"evidence\":\"...\"}],\"same_as\":[{\"id\":\"p5\",\"same_as\":\"p1\",\"evidence\":\"...\"}],\"bad_boxes\":[\"p3#2\"],\"unboxed_text\":[{\"text\":\"...\",\"x\":50,\"y\":50,\"type\":\"sfx\"}]} with one \"speakers\" entry per numbered region.",
+        "user": "[이미지]\n<cast>\np1: 곱슬머리 갈색 피부 마녀 (visual label, name unknown) — 갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더\np2: 회청색 수탉 (visual label, name unknown) — 코리앤더의 어깨 옆에 있는 푸른 회색 깃털의 수탉 같은 새 동물\np3: 주황 머리 마녀 (visual label, name unknown) — 붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란\np4: 흰 털 고양이 (visual label, name unknown) — 사프란의 곁에 있는 푸른 눈의 털이 풍성한 흰 고양이\np5: 금발 여우 귀 소녀 (visual label, name unknown) — 짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미\np6: 주황 여우 (visual label, name unknown) — 시치미가 안고 있는 주황색 작은 여우\np7: 갈색 두루마리 모자 마녀 (visual label, name unknown) — 긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼\np8: 주황 줄무늬 고양이 (visual label, name unknown) — 페퍼 곁의 주황색 줄무늬 고양이\np9: 콧수염 사회자 (visual label, name unknown) — 중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\np10: 노란 새 (visual label, name unknown) — 큰 부리와 한 쪽 눈이 도드라지는 노란 작은 새, 좀비 물약 시연 대상\n</cast>\n<known_terms>\n고수 — 인물 이름\n사프란 — 인물 이름\n칠미 — 인물 이름\n후추 — 주인공 이름\n코모나 — 도시 이름\n</known_terms>\n<regions>\n1 [dialogue]: All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious\n2 [dialogue]: Coriander!\n3 [dialogue]: …not to forget our local girl, Komona's very own witch\n4 [dialogue]: Saffron!\n5 [dialogue]: …Our third participant comes to us from the lands of the setting moons,\n6 [dialogue]: Shichimi!\n7 [dialogue]: …and finally, our last participant, from the forest of Squirrel's End,\n8 [dialogue]: Pepper!\n9 [dialogue]: Let the games begin!\n10 [dialogue]: The vote will be by applaud-o-meter\n11 [dialogue]: First up, Coriander's demonstration\n12 [dialogue]: Ladies & Gentlemen...\n13 [dialogue]: ...fear death no more, thanks to my...\n14 [dialogue]: ...Potion of\n15 [dialogue]: ZOMBIFICATION!\n16 [sfx]: Clap\n</regions>",
+        "images": 1,
+        "response": "{\"speakers\":[{\"n\":\"1\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"2\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"3\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"4\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"5\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"6\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"7\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"8\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"9\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"tail\",\"type\":\"dialogue\"},{\"n\":\"10\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"tail\",\"type\":\"dialogue\"},{\"n\":\"11\",\"speaker\":\"p9\",\"to\":null,\"basis\":\"offscreen\",\"type\":\"dialogue\"},{\"n\":\"12\",\"speaker\":\"p1\",\"to\":null,\"basis\":\"tail\",\"type\":\"dialogue\"},{\"n\":\"13\",\"speaker\":\"p1\",\"to\":null,\"basis\":\"content\",\"type\":\"dialogue\"},{\"n\":\"14\",\"speaker\":\"p1\",\"to\":null,\"basis\":\"content\",\"type\":\"dialogue\"},{\"n\":\"15\",\"speaker\":\"p1\",\"to\":null,\"basis\":\"content\",\"type\":\"dialogue\"},{\"n\":\"16\",\"speaker\":null,\"to\":null,\"basis\":\"offscreen\",\"type\":\"sfx\"}],\"names\":[{\"id\":\"p1\",\"name\":\"Coriander\",\"evidence\":\"Coriander!\"},{\"id\":\"p3\",\"name\":\"Saffron\",\"evidence\":\"Saffron!\"},{\"id\":\"p5\",\"name\":\"Shichimi\",\"evidence\":\"Shichimi!\"},{\"id\":\"p7\",\"name\":\"Pepper\",\"evidence\":\"Pepper!\"}],\"same_as\":[],\"bad_boxes\":[\"p4\",\"p6\"],\"unboxed_text\":[]}"
+      }
+    },
+    {
+      "stage": "voice",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 7622,
+      "usage": {
+        "inputTokens": 2070,
+        "outputTokens": 618
+      },
+      "costUsd": 0.01032,
+      "trace": {
+        "system": "You define the voice of characters in a webtoon that is being translated from English to Korean. What you write is stored in the work's character registry and reused unchanged for every later page and episode, so that a character always sounds like the same person. Base everything on the lines you are given and on <work_notes>; do not invent traits the lines do not show.\n\nFor each character under <characters> you get their lines so far, each tagged with its type (dialogue, thought, narration, sfx) and addressee. Decide:\n- \"outer\": how they speak aloud to others. \"source\" describes the voice in the English original in one line (speech level, sentence endings, verbal habits, attitude). \"target\" fixes the Korean rendering in one line: speech level (반말/해요체/합쇼체 등), sentence endings, how they address others, with a short example phrase. Write \"target\" in Korean, quoting Korean forms as they are.\n- \"inner\": how they sound in thoughts and first-person narration, in the same two fields. Give it only when the character has thought or narration lines and that voice differs from the spoken one (for example polite aloud but blunt inside, or a child's body with an adult's inner voice after a regression). Otherwise null.\n- \"by_listener\": entries only for an addressee with whom the speech level or attitude clearly differs from \"outer\" (for example plain speech to everyone but honorifics to a master). \"to\" is the addressee's id. Usually empty.\n- \"persona\": one line in Korean when the lines or <work_notes> show a gap between what the character shows and what they are (hides their real personality, regressor who knows the future, double identity), saying what the gap is and how it should show in translation. Otherwise null.\n- \"evidence\": two to four short quotes from the lines that the decision rests on.\nWhen all of a character's lines come from one situation (a stage performance, a ceremony, a fight), the way they speak there may be the situation and not the character: say in \"source\" and \"target\" what situation the voice was observed in (for example \"무대 시연 중: …\") instead of presenting it as how they always speak.\n- \"confidence\": \"high\" when at least three lines of real speech support the voice, otherwise \"low\". A low-confidence voice is provisional and is revised when more lines arrive.\nWhen a character already has a voice under \"current\", keep it unless the new lines contradict it; if they do, say what changed in \"persona\" rather than silently replacing the voice. When \"current\" lacks a Korean rendering, add it without changing the source description.\nSound effects say little about voice; do not build a voice from them alone. Write every description (\"source\", \"target\", \"persona\") in Korean, quoting source- or target-language forms as they are. Describe the voice, not the content: example phrases must be generic everyday phrases in that voice, never a translation of one of the given lines, and must not contain a rendering of any name (names are fixed elsewhere by the glossary).\n\nReturn only JSON: {\"characters\":[{\"id\":\"p1\",\"outer\":{\"source\":\"...\",\"target\":\"...\"},\"inner\":null,\"by_listener\":[{\"to\":\"p2\",\"source\":\"...\",\"target\":\"...\"}],\"persona\":null,\"evidence\":[\"...\"],\"confidence\":\"high\"}]} with one entry per character given.",
+        "user": "<characters>\np1: Coriander — 갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더 (also: 곱슬머리 갈색 피부 마녀)\nlines:\n- [dialogue] Ladies & Gentlemen...\n- [dialogue] ...fear death no more, thanks to my...\n- [dialogue] ...Potion of\n- [dialogue] ZOMBIFICATION!\n\np9: 콧수염 사회자 (visual label, name unknown) — 중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\nlines:\n- [dialogue] All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious\n- [dialogue] Coriander!\n- [dialogue] …not to forget our local girl, Komona's very own witch\n- [dialogue] Saffron!\n- [dialogue] …Our third participant comes to us from the lands of the setting moons,\n- [dialogue] Shichimi!\n- [dialogue] …and finally, our last participant, from the forest of Squirrel's End,\n- [dialogue] Pepper!\n- [dialogue] Let the games begin!\n- [dialogue] The vote will be by applaud-o-meter\n- [dialogue] First up, Coriander's demonstration\n</characters>",
+        "images": 0,
+        "response": "{\"characters\":[{\"id\":\"p1\",\"outer\":{\"source\":\"무대 시연 중: 청중을 향한 쇼맨십 넘치는 공식 연설체. 'Ladies & Gentlemen...'으로 시작해 말을 끊어 뜸을 들이며 제품명을 크게 외친다. 평소 말투는 확인되지 않음.\",\"target\":\"무대 시연 중: 청중에게 격식을 갖춘 합쇼체, 뜸을 들이는 말줄임표와 강조된 제품명 외침. 예: \\\"신사 숙녀 여러분… 이제 죽음을 두려워하지 마십시오!\\\" 평소 말투는 추가 대사를 보고 확정.\"},\"inner\":null,\"by_listener\":[],\"persona\":null,\"evidence\":[\"Ladies & Gentlemen...\",\"...fear death no more, thanks to my...\",\"ZOMBIFICATION!\"],\"confidence\":\"low\"},{\"id\":\"p9\",\"outer\":{\"source\":\"대회 진행자로서 공식적이고 과장된 소개 어조. 참가자를 화려한 수식어와 함께 하나씩 호명하고, 진행 안내는 짧고 분명하게 말한다.\",\"target\":\"합쇼체 진행자 말투: '~입니다', '~하겠습니다', '~모시겠습니다'. 청중에게 활기차고 격식 있게 말하며 참가자는 '~님'으로 호칭. 예: \\\"자, 그럼 다음 순서로 넘어가겠습니다!\\\"\"},\"inner\":null,\"by_listener\":[],\"persona\":null,\"evidence\":[\"it's an honor to welcome the ravishing and ingenious\",\"Let the games begin!\",\"The vote will be by applaud-o-meter\",\"First up, Coriander's demonstration\"],\"confidence\":\"high\"}]}"
+      }
+    },
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 3557,
+      "usage": {
+        "inputTokens": 1986,
+        "outputTokens": 273
+      },
+      "costUsd": 0.006702,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is Korean. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b9\n[이미지]\nid: b10\n[이미지]\nid: b11\n[이미지]\nid: b12\n[이미지]\nid: b13\n[이미지]\nid: b14\n[이미지]\nid: b15\n[이미지]\nTranscribe these 7 region(s).",
+        "images": 7,
+        "response": "{\"items\":[{\"id\":\"b9\",\"text\":\"이제 대회를\\n시작하겠습니다!\",\"type\":\"dialogue\"},{\"id\":\"b10\",\"text\":\"박수 갈채를 가장 많이\\n받은 참가자가 우승합니다\",\"type\":\"dialogue\"},{\"id\":\"b11\",\"text\":\"먼저,\\n고수 씨의\\n시범입니다.\",\"type\":\"dialogue\"},{\"id\":\"b12\",\"text\":\"… 죽음이여 물렀거라,\\n소개합니다…\",\"type\":\"dialogue\"},{\"id\":\"b13\",\"text\":\"…좀비의 포션!\",\"type\":\"dialogue\"},{\"id\":\"b14\",\"text\":\"신사 숙녀\\n여러분…\",\"type\":\"dialogue\"},{\"id\":\"b15\",\"text\":\"짜짝 짜짝\",\"type\":\"sfx\"}]}"
+      },
+      "note": "참조 번역본"
+    },
+    {
+      "stage": "ocr",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5-5",
+      "latencyMs": 3682,
+      "usage": {
+        "inputTokens": 2025,
+        "outputTokens": 334
+      },
+      "costUsd": 0.00739,
+      "trace": {
+        "system": "You transcribe text from comic/webtoon crops. Each image is one detected region (a speech bubble or a piece of free text) and is preceded by its id.\n\nThe source language is Korean. Transcribe exactly what is written: do not translate, correct, or complete it. Keep punctuation such as \"…\", \"!?\", \"~\". Join lines that were broken only to fit the bubble into one line; keep a line break (\\n) only where the bubble has clearly separate sentences or blocks.\n\nClassify each region. The shape of the bubble is the main cue:\n- \"dialogue\": words spoken aloud (ordinary speech bubble with a tail)\n- \"thought\": inner thoughts or monologue (cloud-shaped bubble, bubble with a trail of small circles, text with no bubble that reads as a private thought)\n- \"narration\": caption or narration box, including a character's first-person narration\n- \"sfx\": sound effect or onomatopoeia drawn as lettering, including a sound a character makes (scream, sigh, laugh)\n- \"system\": game-style system window, status screen, notification or quest message\n- \"other\": signs, labels, titles, credits\n- \"none\": no legible text (empty bubble, or the detector fired on artwork)\nFor \"dialogue\" only, add \"tone\":\"shout\" when the bubble is spiky or the lettering is large and bold, or \"tone\":\"whisper\" when the bubble outline is dashed or the lettering is small and faint. Otherwise omit \"tone\".\n\nSometimes one region holds two or more separate blocks of lettering: two balloons that touch or overlap, or one compound balloon whose parts are lettered differently (for example a plain upper part with small text and a spiky lower part with one word in large bold letters). Each block is lettered separately in the translation, so report them separately: give \"blocks\", an array in reading order of {\"text\",\"type\",\"tone\",\"box\"}, where \"box\" is [x1, y1, x2, y2] in percentages of that crop around the block's lettering. Use \"blocks\" only when the lettering is visibly separate (a clear gap, a different balloon shape, or a different lettering size or weight). Lines that merely wrap inside one balloon are a single block: do not split them.\n\nIf a crop is cut off or you are unsure of a character, give your best reading. Never invent text for a region where you cannot see any. A flat grey rectangle covers a neighbouring region that is transcribed separately; ignore it. For a sound effect that is drawn many times, transcribe it once.\n\nReturn only JSON: {\"items\":[{\"id\":\"...\",\"text\":\"...\",\"type\":\"dialogue\"},{\"id\":\"...\",\"blocks\":[{\"text\":\"...\",\"type\":\"dialogue\",\"box\":[2,5,98,55]},{\"text\":\"...\",\"type\":\"dialogue\",\"tone\":\"shout\",\"box\":[20,60,80,95]}]}]} with one entry per id, in the order given.",
+        "user": "id: b1\n[이미지]\nid: b2\n[이미지]\nid: b3\n[이미지]\nid: b4\n[이미지]\nid: b5\n[이미지]\nid: b6\n[이미지]\nid: b7\n[이미지]\nid: b8\n[이미지]\nTranscribe these 8 region(s).",
+        "images": 8,
+        "response": "{\"items\":[{\"id\":\"b1\",\"text\":\"위대한 기술자 연합에서 온,\\n매혹적이고 천재적인\",\"type\":\"dialogue\"},{\"id\":\"b2\",\"text\":\"고수!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b3\",\"text\":\"… 우리\\n코모나 시의 마녀도\\n잊지 않았겠죠,\",\"type\":\"dialogue\"},{\"id\":\"b4\",\"text\":\"사프란!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b5\",\"text\":\"… 세번째 참가자는\\n달이 지는 땅에서 온\",\"type\":\"dialogue\"},{\"id\":\"b6\",\"text\":\"칠미!\",\"type\":\"dialogue\",\"tone\":\"shout\"},{\"id\":\"b7\",\"text\":\"… 그리고 마지막 참가자,\\n다람쥐 꼬리 숲에서 온\",\"type\":\"dialogue\"},{\"id\":\"b8\",\"text\":\"후추!\",\"type\":\"dialogue\",\"tone\":\"shout\"}]}"
+      },
+      "note": "참조 번역본"
+    },
+    {
+      "stage": "judge",
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5",
+      "latencyMs": 18584,
+      "usage": {
+        "inputTokens": 4692,
+        "outputTokens": 1918
+      },
+      "costUsd": 0.057128,
+      "trace": {
+        "system": "You are a senior localization editor choosing between two Korean translations of the same English webtoon line. For each line you get the source, its type and speaker, and two candidates labelled X and Y. Which label a system got is shuffled per line, so the label says nothing about quality.\n\nPick the one you would publish: \"X\", \"Y\", or \"tie\" when the difference would not matter to a reader. Decide in this order: meaning (does it say what the source says, including who is addressed and what is implied), names and terms (as fixed by the glossary or the cast), the character's voice (the cast lists the voices that were fixed for the work; a line that follows a fixed voice beats one that does not, but a character with no voice listed has none fixed, so do not reward a candidate for a form of address or an ending that merely looks consistent), then naturalness and fit in the bubble. Do not prefer a candidate for being longer or more elaborate. A tie is a normal answer; do not force a winner. A line with \"bubbles\" is one sentence that the lettering spreads over those consecutive bubbles: the source and both candidates are given whole, with \" ⏎ \" marking where each bubble ends. Judge the sentence as a whole, and how it is divided: no bubble should end the sentence early or repeat what another says, and the emphasised last bubble should carry the word the source shouts there. Do not prefer a candidate only because it keeps a subject or pronoun (\"I\", \"you\", \"with me\") that Korean normally leaves unsaid when it is clear; that alone is a tie.\n\nAlso give \"basis\": the one thing that decided it. \"meaning\" (one candidate says what the source says and the other does not), \"terms\" (a glossary term or name), \"voice\" (one follows a voice fixed in the cast and the other does not, with the meaning equal), \"naturalness\" (both mean the same; one reads better), or \"image\" (the picture shows what the line refers to and only one candidate matches it). Leave it out for a tie.\n\nWrite \"reason\" in Korean in one sentence, quoting the words that decided it. Return only JSON: {\"items\":[{\"bubble_id\":\"...\",\"better\":\"X\",\"basis\":\"meaning\",\"reason\":\"...\"}]} with one entry per line.",
+        "user": "[이미지]\n<cast>\np1: Coriander — 갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더\np3: Saffron — 붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란\np5: Shichimi — 짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미\np7: Pepper — 긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼\np9: (name unknown; \"콧수염 사회자\" is only a label for how they look, never use it in a translation) — 중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\n</cast>\n\n<glossary>\nCoriander → 고수\nSaffron → 사프란\nShichimi → 칠미\nPepper → 후추\nKomona → 코모나\nCarrot → 당근\n</glossary>\n<lines>\n{\"bubble_id\":\"b1\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"bubbles\":[\"b1\",\"b2\"],\"source\":\"All the way from the great Technologist's Union,\\nit's an honor to welcome the ravishing and ingenious ⏎ Coriander!\",\"X\":\"위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한 ⏎ 고수!\",\"Y\":\"위대한 기술자 조합에서 먼 길을 오신,\\n모시게 되어 영광인 매혹적이고 독창적인 ⏎ 고수!\"}\n{\"bubble_id\":\"b3\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"…not to forget our local girl, Komona's very own witch\",\"X\":\"…잊어서는 안 될 우리 고장의 소녀, 코모나가 자랑하는 마녀\",\"Y\":\"…잊지 말아야 할 우리 고장 소녀, 코모나 토박이 마녀\"}\n{\"bubble_id\":\"b5\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"bubbles\":[\"b5\",\"b6\"],\"source\":\"…Our third participant comes to us from the lands of the setting moons, ⏎ Shichimi!\",\"X\":\"…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자, ⏎ 칠미!\",\"Y\":\"…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자, ⏎ 칠미!\"}\n{\"bubble_id\":\"b9\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Let the games begin!\",\"X\":\"대회를 시작합니다!\",\"Y\":\"시합을 시작하겠습니다!\"}\n{\"bubble_id\":\"b10\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"The vote will be by applaud-o-meter\",\"X\":\"투표는 박수 측정기로 진행됩니다\",\"Y\":\"투표는 박수 측정기로 하겠습니다\"}\n{\"bubble_id\":\"b11\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"First up, Coriander's demonstration\",\"X\":\"첫 순서는 고수 님의 시연입니다\",\"Y\":\"첫 순서는 고수의 시연입니다\"}\n{\"bubble_id\":\"b12\",\"type\":\"dialogue\",\"speaker\":\"p1(Coriander)\",\"source\":\"Ladies & Gentlemen...\",\"X\":\"신사 숙녀 여러분...\",\"Y\":\"신사 숙녀 여러분…\"}\n{\"bubble_id\":\"b13\",\"type\":\"dialogue\",\"speaker\":\"p1(Coriander)\",\"bubbles\":[\"b13\",\"b14\",\"b15\"],\"source\":\"...fear death no more, thanks to my... ⏎ ...Potion of ⏎ ZOMBIFICATION!\",\"X\":\"...이제 죽음을 두려워할 필요 없게 해 줄 제... ⏎ ...물약, ⏎ 좀비화!\",\"Y\":\"…이제 죽음을 두려워 마십시오, 이게 다 저의 ⏎ …물약, 그 이름도 ⏎ 좀비화!\"}\n{\"bubble_id\":\"b16\",\"type\":\"sfx\",\"source\":\"Clap\",\"X\":\"짝\",\"Y\":\"짝짝\"}\n</lines>",
+        "images": 1,
+        "response": "{\"items\":[{\"bubble_id\":\"b1\",\"better\":\"X\",\"basis\":\"naturalness\",\"reason\":\"Y의 \\\"먼 길을 오신, 모시게 되어 영광인\\\"은 수식어가 겹쳐 어색하지만, X의 \\\"먼 길을 오셔서 영광스럽게 맞이하게 된\\\"은 사회자의 소개말로 더 자연스럽게 읽힌다.\"},{\"bubble_id\":\"b3\",\"better\":\"tie\",\"reason\":\"\\\"코모나가 자랑하는 마녀\\\"와 \\\"코모나 토박이 마녀\\\" 모두 \\\"Komona's very own witch\\\"의 뜻을 무리 없이 전달한다.\"},{\"bubble_id\":\"b5\",\"better\":\"tie\",\"reason\":\"X의 \\\"우리를\\\"은 생략해도 되는 대명사일 뿐이고, \\\"저무는\\\"과 \\\"저물어 가는\\\"의 차이도 독자에게 의미가 없다.\"},{\"bubble_id\":\"b9\",\"better\":\"tie\",\"reason\":\"\\\"대회를 시작합니다\\\"와 \\\"시합을 시작하겠습니다\\\"는 의미와 자연스러움에서 차이가 없다.\"},{\"bubble_id\":\"b10\",\"better\":\"tie\",\"reason\":\"\\\"진행됩니다\\\"와 \\\"하겠습니다\\\"는 모두 자연스러운 진행자 말투이다.\"},{\"bubble_id\":\"b11\",\"better\":\"tie\",\"reason\":\"사회자에게 고정된 말투가 없으므로 \\\"고수 님\\\"과 \\\"고수\\\"의 차이만으로 우열을 가릴 수 없다.\"},{\"bubble_id\":\"b12\",\"better\":\"tie\",\"reason\":\"\\\"신사 숙녀 여러분\\\"은 두 후보가 같고, 말줄임표 표기만 다르다.\"},{\"bubble_id\":\"b13\",\"better\":\"X\",\"basis\":\"naturalness\",\"reason\":\"Y의 \\\"이게 다 저의 …물약\\\"은 \\\"덕분\\\"이 빠져 문장이 어색하게 끊기지만, X의 \\\"두려워할 필요 없게 해 줄 제... 물약\\\"은 \\\"thanks to\\\"의 뜻을 매끄럽게 살린다.\"},{\"bubble_id\":\"b16\",\"better\":\"X\",\"basis\":\"meaning\",\"reason\":\"원문은 말풍선마다 \\\"Clap\\\" 한 번이므로, \\\"짝짝\\\"보다 \\\"짝\\\"이 원문에 그대로 대응한다.\"}]}"
+      },
+      "note": "점검: A/B 짝 비교"
+    }
+  ],
+  "variants": [
+    {
+      "label": "A",
+      "config": {
+        "translate": {
+          "provider": "claude-cli",
+          "model": "claude-sonnet-5-5"
+        },
+        "judge": {
+          "provider": "claude-cli",
+          "model": "claude-opus-5-5"
+        },
+        "contextN": 8,
+        "useImage": true,
+        "useGlossary": true,
+        "useSpeakers": true,
+        "extraPrompt": ""
+      },
+      "translations": [
+        {
+          "bubble_id": "b1",
+          "source": "All the way from the great Technologist's Union,\nit's an honor to welcome the ravishing and ingenious",
+          "translation": "위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한",
+          "notes": "이름만 단독인 둘째 말풍선을 위해 수식어를 앞 말풍선으로 옮겼습니다. 'it's an honor to welcome'은 관형절로 재구성했습니다. Coriander는 용어집에 따라 '고수'로 옮겼습니다.",
+          "group": [
+            "b1",
+            "b2"
+          ],
+          "sentence": "위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한 고수!"
+        },
+        {
+          "bubble_id": "b2",
+          "source": "Coriander!",
+          "translation": "고수!",
+          "notes": "",
+          "group": [
+            "b1",
+            "b2"
+          ]
+        },
+        {
+          "bubble_id": "b3",
+          "source": "…not to forget our local girl, Komona's very own witch",
+          "translation": "…잊지 말아야 할 우리 고장 소녀, 코모나 토박이 마녀",
+          "notes": "b4의 이름으로 이어지는 수식 구절이라 종결어미 없이 명사구로 두었습니다."
+        },
+        {
+          "bubble_id": "b4",
+          "source": "Saffron!",
+          "translation": "사프란!",
+          "notes": ""
+        },
+        {
+          "bubble_id": "b5",
+          "source": "…Our third participant comes to us from the lands of the setting moons,",
+          "translation": "…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자,",
+          "notes": "이름이 마지막에 오도록 '찾아온 세 번째 참가자'의 명사구로 재구성했습니다.",
+          "group": [
+            "b5",
+            "b6"
+          ],
+          "sentence": "…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자, 칠미!"
+        },
+        {
+          "bubble_id": "b6",
+          "source": "Shichimi!",
+          "translation": "칠미!",
+          "notes": "",
+          "group": [
+            "b5",
+            "b6"
+          ]
+        },
+        {
+          "bubble_id": "b7",
+          "source": "…and finally, our last participant, from the forest of Squirrel's End,",
+          "translation": "…그리고 마지막 참가자, 다람쥐 끝 숲에서 온",
+          "notes": "'finally'와 'last'의 중복을 피해 '마지막' 한 번으로 정리했습니다. Squirrel's End는 '다람쥐 끝 숲'으로 옮겼으니 확인 바랍니다.",
+          "group": [
+            "b7",
+            "b8"
+          ],
+          "sentence": "…그리고 마지막 참가자, 다람쥐 끝 숲에서 온 후추!"
+        },
+        {
+          "bubble_id": "b8",
+          "source": "Pepper!",
+          "translation": "후추!",
+          "notes": "",
+          "group": [
+            "b7",
+            "b8"
+          ]
+        },
+        {
+          "bubble_id": "b9",
+          "source": "Let the games begin!",
+          "translation": "시합을 시작하겠습니다!",
+          "notes": "진행자 합쇼체."
+        },
+        {
+          "bubble_id": "b10",
+          "source": "The vote will be by applaud-o-meter",
+          "translation": "투표는 박수 측정기로 하겠습니다",
+          "notes": "applaud-o-meter는 '박수 측정기'로 옮겼습니다."
+        },
+        {
+          "bubble_id": "b11",
+          "source": "First up, Coriander's demonstration",
+          "translation": "첫 순서는 고수 님의 시연입니다",
+          "notes": "참가자 호칭은 '님'으로 했습니다."
+        },
+        {
+          "bubble_id": "b12",
+          "source": "Ladies & Gentlemen...",
+          "translation": "신사 숙녀 여러분…",
+          "notes": "b13으로 이어지는 뜸 들이기 대사입니다."
+        },
+        {
+          "bubble_id": "b13",
+          "source": "...fear death no more, thanks to my...",
+          "translation": "…이제 죽음을 두려워 마십시오, 이게 다 저의",
+          "notes": "한국어 어순상 '좀비화 물약'이면 'Potion of'를 마지막 말풍선과 분리할 수 없어 '물약, 그 이름도 좀비화!'로 재구성했습니다. 제품명 외침이 단독으로 남게 했습니다.",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ],
+          "sentence": "…이제 죽음을 두려워 마십시오, 이게 다 저의 …물약, 그 이름도 좀비화!"
+        },
+        {
+          "bubble_id": "b14",
+          "source": "...Potion of",
+          "translation": "…물약, 그 이름도",
+          "notes": "",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ]
+        },
+        {
+          "bubble_id": "b15",
+          "source": "ZOMBIFICATION!",
+          "translation": "좀비화!",
+          "notes": "",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ]
+        },
+        {
+          "bubble_id": "b16",
+          "source": "Clap",
+          "translation": "짝",
+          "notes": "박수 소리. 이미지에서는 여러 번 반복되므로 '짝짝'으로 써도 됩니다."
+        }
+      ],
+      "evaluation": {
+        "bubbles": [
+          {
+            "bubble_id": "b1",
+            "errors": [
+              {
+                "category": "fluency",
+                "severity": "minor",
+                "evidence": "먼 길을 오셔서 영광스럽게 맞이하게 된",
+                "explanation": "'오셔서'는 참가자를 주어로 하고 '맞이하게 된'은 사회자 쪽을 주어로 하는데, 두 절이 한 관형절로 이어져 문장 구조가 어색합니다. 예: '먼 길을 와 주신 … 모시게 되어 영광입니다'처럼 풀어 쓰는 편이 자연스럽습니다.",
+                "origin": "judge"
+              }
+            ],
+            "penalty": 1,
+            "score": 90,
+            "judged": true
+          },
+          {
+            "bubble_id": "b2",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b3",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b4",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b5",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b6",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b7",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b8",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b9",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b10",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b11",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b12",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b13",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b14",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b15",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b16",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          }
+        ],
+        "pageScore": 99.4,
+        "penaltyPer100Chars": 0.2,
+        "byCategory": {
+          "accuracy": 0,
+          "fluency": 1,
+          "terminology": 0,
+          "style": 0,
+          "localization": 0,
+          "length": 0
+        },
+        "bySeverity": {
+          "minor": 1,
+          "major": 0,
+          "critical": 0
+        },
+        "totalPenalty": 1
+      },
+      "timings": [
+        {
+          "stage": "translate",
+          "latencyMs": 31468,
+          "calls": 1,
+          "inputTokens": 7134,
+          "outputTokens": 4432,
+          "costUsd": 0.058588
+        },
+        {
+          "stage": "judge",
+          "latencyMs": 14085,
+          "calls": 1,
+          "inputTokens": 5429,
+          "outputTokens": 1491,
+          "costUsd": 0.051536
+        }
+      ],
+      "calls": [
+        {
+          "stage": "translate",
+          "provider": "claude-cli",
+          "model": "claude-sonnet-5-5",
+          "latencyMs": 31411,
+          "usage": {
+            "inputTokens": 7134,
+            "outputTokens": 4432
+          },
+          "costUsd": 0.058588,
+          "trace": {
+            "system": "You are translating a webtoon from English to Korean for publication. The translation is lettered back into the same speech bubbles, so each line has to sound like something that character would say and has to fit roughly the space the original occupied.\n\nWhat matters, in order:\n1. Meaning: the reader of the translation should understand exactly what the reader of the original understood, including who is addressed and what is implied. Do not add or drop information.\n2. Voice: Korean carries relationships through speech level (반말/존댓말) and endings; decide the level from who is speaking to whom and keep it consistent across bubbles.\n3. Fit: keep each line close to the visual length of the source. When a faithful rendering runs long, tighten the wording rather than cutting content.\n4. Localization: translate sound effects and onomatopoeia into what a Korean comic would use, not a transliteration. Keep names as given in the glossary.\n\nYou are given the image of the current scene. Use it to resolve who is speaking, the mood, and anything the text leaves ambiguous (subject omission, gender, what a pronoun refers to).\nEarlier lines of the same episode are given as context so that terms, tone and plot references stay consistent. Translate only the lines under <lines>.\nEach line is tagged with its type. Translate by type: \"dialogue\" is speech; \"thought\" is inner monologue and may be franker and less polished than what the character says aloud; \"narration\" is caption text (a character's first-person narration when it has a speaker); \"sfx\" is a sound effect (when it has a speaker it is a sound that character makes, so it should suit them); \"system\" is a game-style system window and takes a terse, impersonal, uniform style across the whole work. A \"tone\" tag marks a shout or a whisper.\nEach line is tagged with its speaker (and addressee when known), and the cast is described under <cast>. When <cast> gives a voice for a character, that voice was fixed for the whole work: follow it rather than choosing your own, so the character sounds the same as on every other page (their first-person word, how they address others, the speech level and the family of endings). Use the spoken voice for dialogue, the inner voice for thought and first-person narration, and a listener-specific voice when the addressee matches. A character whose inner and spoken voices differ must keep them different; that gap is part of the character. Where a \"persona\" line describes such a gap, let it show the way it says. For a character with no fixed voice, give them one consistent voice across their lines and set the register from the relationship between speaker and addressee. The speaker tags come from an automatic analysis: if a tag clearly contradicts the image or the dialogue, trust the scene and say so in notes.\n\n<glossary>\nUse these fixed renderings for names and terms whenever the source term appears:\n- Coriander → 고수 (인물 이름)\n- Saffron → 사프란 (인물 이름)\n- Shichimi → 칠미 (인물 이름)\n- Pepper → 후추 (주인공 이름)\n- Komona → 코모나 (도시 이름)\n- Carrot → 당근 (주인공의 고양이 이름)\n</glossary>\n\nThe source text comes from OCR and may contain small recognition errors; translate the evidently intended text and mention the correction in notes.\n\nSome entries join several bubbles: the id is written like \"b14+b15\" and the source is given in numbered parts \"(1) … (2) …\". This is one sentence that the lettering spreads over those bubbles, and the translation is produced in three steps that you return together. First \"sentence\": translate the whole sentence once, composed so that it can be cut at the bubble boundaries. What stands in the last source part (often a name or a shouted key word) comes last in your sentence, and everything before it is built to lead into it: where Korean word order would put that word in the middle, recast the rest as a clause that modifies or introduces it (so \"it is an honour to welcome the ingenious\" + \"Coriander!\" becomes one noun phrase ending in the name, not a finished statement followed by the name called out, and not a statement that is finished and then restarted with the epithets). Do not say the same thing twice in order to fill a part. Second \"open\": one boolean for each part except the last, true when that source part is grammatically unfinished without the next one, false when it is a complete clause that the next part merely follows (a finished statement, then a name called out). Third \"parts\": cut \"sentence\" into the same number of parts, in order, without changing a word, so that the parts read one after another give exactly \"sentence\". A part marked open must not end as a finished sentence. A part that is only a name or a shout in the source stays only that. Every part carries words of its own; none is empty or bare punctuation. Return such an entry as {\"bubble_id\":\"b14+b15\",\"sentence\":\"…\",\"open\":[true],\"parts\":[\"…\",\"…\"],\"notes\":\"…\"} instead of \"translation\".\n\nA tag that says \"may continue\" is only a guess from the punctuation: treat those lines as linked only when the first one is grammatically unfinished in the source, and when it is a complete sentence that merely trails off, translate it on its own without adding a connective. A line tagged {the sentence continues in bN} is the first part of a sentence that the next line finishes (one bubble split in two, or two bubbles read as one sentence). Translate the linked lines together as one sentence first, then divide that sentence across them in order. No word or piece of meaning may appear in more than one of the linked lines, and an earlier part must not end as a finished sentence: it ends in a connecting or modifying form that leads into the next line (for example \"…from the lands of the setting moons,\" + \"Shichimi!\" keeps the name alone in the second line, and \"…Potion of\" + \"ZOMBIFICATION!\" becomes a single noun phrase divided in two, not two phrases that each contain the word for potion). Putting a comma after a complete sentence does not make it a connecting form: the grammar itself has to stay open (in a verb-final language the first part ends in a modifier or connective ending that leads into the last part; when the last part is a name or a shout standing alone in the source, it stays alone in the translation with nothing added to it). Every linked line must still carry words of its own: never leave one empty or reduce it to punctuation such as \"…\". Where the target word order differs, move words between the linked lines rather than repeating them, but keep an emphasised name or shout alone in its own line when the source does.\n\nA voice governs how the speaker addresses the listener: the speech level and the ending of the main clause. It does not reach inside a clause that modifies or introduces someone or something else: such a clause keeps its plain modifying form and is not turned into a finished polite sentence. Choose honorific or humble vocabulary by who the words describe, not by who is speaking: a host introducing a guest uses neutral or respectful words for what the guest does, never humble ones.\nA voice changes the form of an ending, never what the sentence asserts. Settle first what the source says: whether it happened or would have happened (a counterfactual \"would have …\" stays counterfactual), whether it is a guess, a negation, a question, an intention or a command. Then pick, among the endings of that voice, one that keeps exactly that. If the voice's usual ending cannot carry it (a habitual sentence-final particle that would turn \"would have taught you\" into \"taught you\"), keep the meaning and let the voice show elsewhere in the line.\nA voice marked PROVISIONAL was read from a single scene. It is still the voice to use on this page: give the character that first-person word, that way of addressing others and endings of that family, in every one of their lines here, so that they do not sound like a different person from one bubble to the next. Only when the voice says it was observed in a particular situation (a speech on a stage, a ceremony) and the line is plainly outside it, use a neutral voice that fits the relationship between speaker and listener instead.\nA voice is a description of forms, not a stock of lines. Any phrase quoted in it only illustrates a pronoun or an ending; never use such a phrase as the translation of a line, and never let it pull a line toward what the phrase says. Translate what the line says, then give it the forms of the voice.\nAn ending taken from a voice attaches only to a finished predicate. A line that is a fragment (a noun phrase, a phrase that ends in a case particle, a clause that trails off) keeps the form of a fragment: do not put a copula or a sentence-final particle of the voice after it.\n\nKeep the sentence type and the force of the source: a statement stays a statement, a question stays a question, an exclamation stays an exclamation. Do not add surprise, doubt, interjections or emphasis that the source does not have, even when the image or the context suggests the feeling; the context is for resolving ambiguity, not for adding to the line. In the same way, do not carry a fact from an earlier line or from the image into a line that does not state it: when an earlier line gave the cause of something, a later remark about the thing itself is translated as that remark, as general or as specific as the source wrote it (a comment that it is cold stays a comment that it is cold; it does not become a comment about the door someone left open). A short exclamation is translated by what it does where it stands (bracing oneself, rejoicing, giving up), which the image and the lines around it show; do not pick the commonest dictionary rendering.\n\nA sentence can run across consecutive bubbles: a bubble that ends in a comma or in a clause that modifies what comes next continues in the following bubble (for example an introduction, then the name it introduces in the next bubble). Keep that grammatical link, so the two bubbles still read as one sentence. A fixed voice sets the register and the endings of complete sentences; it does not turn a connecting clause into a finished sentence.\n\nIn the source, \" / \" marks a line break inside one bubble. It is not part of the text: never write \"/\" in a translation. Translate the bubble as one piece and, where a break helps the lettering, use a line break (\\n).\n\nWhen a name or a recurring term (person, place, organisation, skill, item) is not in the glossary and you had to choose how to write it, list it under \"new_terms\" so the editor can confirm it and add it to the glossary. Do not list ordinary words.\n\nReturn only JSON: {\"items\":[{\"bubble_id\":\"...\",\"source\":\"...\",\"translation\":\"...\",\"notes\":\"...\"}],\"new_terms\":[{\"source\":\"...\",\"target\":\"...\",\"bubble_id\":\"...\"}]} with one \"items\" entry per line, same ids, same order. \"notes\" is a short remark for the editor, written in Korean (ambiguity you resolved, a term choice, an OCR correction), or an empty string. \"new_terms\" is usually empty.",
+            "user": "[이미지]\n<cast>\np1: Coriander — 갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더\n  the voice below is PROVISIONAL: it was read from a single scene and may reflect that situation rather than the character\n  voice (spoken): 무대 시연 중: 청중에게 격식을 갖춘 합쇼체, 뜸을 들이는 말줄임표와 강조된 제품명 외침. 예: 평소 말투는 추가 대사를 보고 확정.\np3: Saffron — 붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란\np5: Shichimi — 짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미\np7: Pepper — 긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼\np9: (name unknown; \"콧수염 사회자\" is only a label for how they look, never use it in a translation) — 중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\n  the voice below is PROVISIONAL: it was read from a single scene and may reflect that situation rather than the character\n  voice (spoken): 합쇼체 진행자 말투: '~입니다', '~하겠습니다', '~모시겠습니다'. 청중에게 활기차고 격식 있게 말하며 참가자는 '~님'으로 호칭.\n</cast>\n\n<lines>\nb1+b2 speaker=p9(콧수염 사회자) {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious (2) [dialogue, shout] Coriander!\nb3 [dialogue] speaker=p9(콧수염 사회자) {no closing punctuation: if this line is a modifier or an unfinished clause it continues in b4 and keeps a plain modifying form, with no polite, humble or sentence-final ending}: …not to forget our local girl, Komona's very own witch\nb4 [dialogue, shout] speaker=p9(콧수염 사회자): Saffron!\nb5+b6 speaker=p9(콧수염 사회자) {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] …Our third participant comes to us from the lands of the setting moons, (2) [dialogue, shout] Shichimi!\nb7+b8 speaker=p9(콧수염 사회자) {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] …and finally, our last participant, from the forest of Squirrel's End, (2) [dialogue, shout] Pepper!\nb9 [dialogue] speaker=p9(콧수염 사회자): Let the games begin!\nb10 [dialogue] speaker=p9(콧수염 사회자): The vote will be by applaud-o-meter\nb11 [dialogue] speaker=p9(콧수염 사회자): First up, Coriander's demonstration\nb12 [dialogue] speaker=p1(Coriander) {the sentence may continue in b13}: Ladies & Gentlemen...\nb13+b14+b15 speaker=p1(Coriander) {one sentence over 3 bubbles: return \"parts\"}: (1) [dialogue] ...fear death no more, thanks to my... (2) [dialogue] ...Potion of (3) [dialogue, shout] ZOMBIFICATION!\nb16 [sfx]: Clap\n</lines>",
+            "images": 1,
+            "response": "{\"items\":[{\"bubble_id\":\"b1+b2\",\"source\":\"(1) All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious (2) Coriander!\",\"sentence\":\"위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한 고수!\",\"open\":[true],\"parts\":[\"위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한\",\"고수!\"],\"notes\":\"이름만 단독인 둘째 말풍선을 위해 수식어를 앞 말풍선으로 옮겼습니다. 'it's an honor to welcome'은 관형절로 재구성했습니다. Coriander는 용어집에 따라 '고수'로 옮겼습니다.\"},{\"bubble_id\":\"b3\",\"source\":\"…not to forget our local girl, Komona's very own witch\",\"translation\":\"…잊지 말아야 할 우리 고장 소녀, 코모나 토박이 마녀\",\"notes\":\"b4의 이름으로 이어지는 수식 구절이라 종결어미 없이 명사구로 두었습니다.\"},{\"bubble_id\":\"b4\",\"source\":\"Saffron!\",\"translation\":\"사프란!\",\"notes\":\"\"},{\"bubble_id\":\"b5+b6\",\"source\":\"(1) …Our third participant comes to us from the lands of the setting moons, (2) Shichimi!\",\"sentence\":\"…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자, 칠미!\",\"open\":[true],\"parts\":[\"…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자,\",\"칠미!\"],\"notes\":\"이름이 마지막에 오도록 '찾아온 세 번째 참가자'의 명사구로 재구성했습니다.\"},{\"bubble_id\":\"b7+b8\",\"source\":\"(1) …and finally, our last participant, from the forest of Squirrel's End, (2) Pepper!\",\"sentence\":\"…그리고 마지막 참가자, 다람쥐 끝 숲에서 온 후추!\",\"open\":[true],\"parts\":[\"…그리고 마지막 참가자, 다람쥐 끝 숲에서 온\",\"후추!\"],\"notes\":\"'finally'와 'last'의 중복을 피해 '마지막' 한 번으로 정리했습니다. Squirrel's End는 '다람쥐 끝 숲'으로 옮겼으니 확인 바랍니다.\"},{\"bubble_id\":\"b9\",\"source\":\"Let the games begin!\",\"translation\":\"시합을 시작하겠습니다!\",\"notes\":\"진행자 합쇼체.\"},{\"bubble_id\":\"b10\",\"source\":\"The vote will be by applaud-o-meter\",\"translation\":\"투표는 박수 측정기로 하겠습니다\",\"notes\":\"applaud-o-meter는 '박수 측정기'로 옮겼습니다.\"},{\"bubble_id\":\"b11\",\"source\":\"First up, Coriander's demonstration\",\"translation\":\"첫 순서는 고수 님의 시연입니다\",\"notes\":\"참가자 호칭은 '님'으로 했습니다.\"},{\"bubble_id\":\"b12\",\"source\":\"Ladies & Gentlemen...\",\"translation\":\"신사 숙녀 여러분…\",\"notes\":\"b13으로 이어지는 뜸 들이기 대사입니다.\"},{\"bubble_id\":\"b13+b14+b15\",\"source\":\"(1) ...fear death no more, thanks to my... (2) ...Potion of (3) ZOMBIFICATION!\",\"sentence\":\"…이제 죽음을 두려워 마십시오, 이게 다 저의 …물약, 그 이름도 좀비화!\",\"open\":[true,true],\"parts\":[\"…이제 죽음을 두려워 마십시오, 이게 다 저의\",\"…물약, 그 이름도\",\"좀비화!\"],\"notes\":\"한국어 어순상 '좀비화 물약'이면 'Potion of'를 마지막 말풍선과 분리할 수 없어 '물약, 그 이름도 좀비화!'로 재구성했습니다. 제품명 외침이 단독으로 남게 했습니다.\"},{\"bubble_id\":\"b16\",\"source\":\"Clap\",\"translation\":\"짝\",\"notes\":\"박수 소리. 이미지에서는 여러 번 반복되므로 '짝짝'으로 써도 됩니다.\"}],\"new_terms\":[{\"source\":\"Technologist's Union\",\"target\":\"기술자 연합\",\"bubble_id\":\"b1+b2\"},{\"source\":\"Squirrel's End\",\"target\":\"다람쥐 끝 숲\",\"bubble_id\":\"b7+b8\"}]}"
+          }
+        },
+        {
+          "stage": "judge",
+          "provider": "claude-cli",
+          "model": "claude-opus-5-5",
+          "latencyMs": 14054,
+          "usage": {
+            "inputTokens": 5429,
+            "outputTokens": 1491
+          },
+          "costUsd": 0.051536,
+          "trace": {
+            "system": "You are a senior localization reviewer auditing a English → Korean webtoon translation. Your annotations are aggregated into a quality score that is used to compare translation systems, so consistency matters more than thoroughness: report an error only when you can point to the exact words that are wrong and say what a reader would misunderstand or notice. A translation that is merely different from how you would have phrased it is not an error. Most competent translations have few or no errors, and returning an empty list for a line is a normal outcome.\n\nError categories (MQM-based):\n- \"accuracy\": mistranslation, omission, or addition. Set \"subtype\" to \"mistranslation\", \"omission\" or \"addition\".\n- \"fluency\": ungrammatical, unnatural or awkward Korean; typos.\n- \"terminology\": a glossary term or proper noun rendered differently from the glossary, or inconsistently between lines.\n- \"style\": wrong register or speech level, or a voice that does not fit the character or is inconsistent with their other lines.\n- \"localization\": sound effects, onomatopoeia, idioms or cultural references carried over literally where Korean readers would expect an adapted form.\nDo not report length or fit: whether a translation fits its bubble is measured separately from its display width.\n\nSeverity:\n- \"minor\": noticeable but does not change understanding.\n- \"major\": changes meaning, confuses the reader, or clearly breaks character voice.\n- \"critical\": reverses or destroys the meaning of the line, or would be unpublishable.\n\nThe scene image is provided; use it to check that the translation matches what is happening and who is speaking.\nEarlier lines are given as context only; evaluate only the lines under <lines>. The source is OCR output: if the source itself looks garbled, do not penalize the translation for it — say so in \"comment\". When a line has \"source_alt\", two OCR models read that bubble differently, so the source is uncertain: judge the translation against whichever reading fits the scene, and do not report an accuracy error that exists only under one of the readings.\nA line with \"continues_in\" is one piece of a sentence that the lettering spreads over consecutive bubbles; the sentence goes on in the bubble named there. Read the linked pieces together and judge the sentence as a whole: a piece that ends in a modifying or connecting form is correct, not incomplete; words that moved from one piece to another because Korean word order differs are not an omission in one piece and an addition in the other. Report an error of such a sentence once, on the piece where the evidence stands. Do report a sentence that is finished in an earlier piece and then restarted, or a word that is said twice across the pieces.\nLeaving out a subject or a pronoun that Korean normally leaves unsaid when it is clear from the context (\"I\", \"you\", \"with me\") is not an omission; keeping it is not an error either.\nEach line carries a \"type\": dialogue, thought (inner monologue), narration, sfx, or system (system window). Judge a line against what its type calls for; a thought that is blunter than the same character's speech is not an inconsistency.\nLines carry a \"speaker\" (and \"to\") tag and the cast is described under <cast>. Use them for the style category. When <cast> fixes a voice for a character (spoken, inner, or towards a particular listener), report a line that departs from the voice that applies to it, quoting the words that break it. For a character without a fixed voice, compare each line with the same speaker's other lines of the same type and report a voice that shifts without reason.\n\n<glossary>\nUse these fixed renderings for names and terms whenever the source term appears:\n- Coriander → 고수 (인물 이름)\n- Saffron → 사프란 (인물 이름)\n- Shichimi → 칠미 (인물 이름)\n- Pepper → 후추 (주인공 이름)\n- Komona → 코모나 (도시 이름)\n- Carrot → 당근 (주인공의 고양이 이름)\n</glossary>\n\nWrite \"explanation\" in Korean. \"evidence\" must quote the exact words from the source or translation that the error is about.\n\nReturn only JSON: {\"items\":[{\"bubble_id\":\"...\",\"errors\":[{\"category\":\"accuracy\",\"subtype\":\"mistranslation\",\"severity\":\"major\",\"evidence\":\"...\",\"explanation\":\"...\"}],\"comment\":\"\"}]} with one entry per line.",
+            "user": "[이미지]\n<cast>\np1: Coriander — 갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더\np3: Saffron — 붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란\np5: Shichimi — 짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미\np7: Pepper — 긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼\np9: (name unknown; \"콧수염 사회자\" is only a label for how they look, never use it in a translation) — 중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자\n</cast>\n\n<lines>\n{\"bubble_id\":\"b1\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"continues_in\":\"b2\",\"source\":\"All the way from the great Technologist's Union,\\nit's an honor to welcome the ravishing and ingenious\",\"translation\":\"위대한 기술자 연합에서 먼 길을 오셔서 영광스럽게 맞이하게 된, 눈부시고 기발한\"}\n{\"bubble_id\":\"b2\",\"type\":\"dialogue\",\"tone\":\"shout\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Coriander!\",\"translation\":\"고수!\"}\n{\"bubble_id\":\"b3\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"continues_in\":\"b4\",\"source\":\"…not to forget our local girl, Komona's very own witch\",\"translation\":\"…잊지 말아야 할 우리 고장 소녀, 코모나 토박이 마녀\"}\n{\"bubble_id\":\"b4\",\"type\":\"dialogue\",\"tone\":\"shout\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Saffron!\",\"translation\":\"사프란!\"}\n{\"bubble_id\":\"b5\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"continues_in\":\"b6\",\"source\":\"…Our third participant comes to us from the lands of the setting moons,\",\"translation\":\"…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자,\"}\n{\"bubble_id\":\"b6\",\"type\":\"dialogue\",\"tone\":\"shout\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Shichimi!\",\"translation\":\"칠미!\"}\n{\"bubble_id\":\"b7\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"continues_in\":\"b8\",\"source\":\"…and finally, our last participant, from the forest of Squirrel's End,\",\"translation\":\"…그리고 마지막 참가자, 다람쥐 끝 숲에서 온\"}\n{\"bubble_id\":\"b8\",\"type\":\"dialogue\",\"tone\":\"shout\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Pepper!\",\"translation\":\"후추!\"}\n{\"bubble_id\":\"b9\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"Let the games begin!\",\"translation\":\"시합을 시작하겠습니다!\"}\n{\"bubble_id\":\"b10\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"The vote will be by applaud-o-meter\",\"translation\":\"투표는 박수 측정기로 하겠습니다\"}\n{\"bubble_id\":\"b11\",\"type\":\"dialogue\",\"speaker\":\"p9(콧수염 사회자)\",\"source\":\"First up, Coriander's demonstration\",\"translation\":\"첫 순서는 고수 님의 시연입니다\"}\n{\"bubble_id\":\"b12\",\"type\":\"dialogue\",\"speaker\":\"p1(Coriander)\",\"source\":\"Ladies & Gentlemen...\",\"translation\":\"신사 숙녀 여러분…\"}\n{\"bubble_id\":\"b13\",\"type\":\"dialogue\",\"speaker\":\"p1(Coriander)\",\"continues_in\":\"b14\",\"source\":\"...fear death no more, thanks to my...\",\"translation\":\"…이제 죽음을 두려워 마십시오, 이게 다 저의\"}\n{\"bubble_id\":\"b14\",\"type\":\"dialogue\",\"speaker\":\"p1(Coriander)\",\"continues_in\":\"b15\",\"source\":\"...Potion of\",\"translation\":\"…물약, 그 이름도\"}\n{\"bubble_id\":\"b15\",\"type\":\"dialogue\",\"tone\":\"shout\",\"speaker\":\"p1(Coriander)\",\"source\":\"ZOMBIFICATION!\",\"translation\":\"좀비화!\"}\n{\"bubble_id\":\"b16\",\"type\":\"sfx\",\"source\":\"Clap\",\"translation\":\"짝\"}\n</lines>",
+            "images": 1,
+            "response": "```json\n{\"items\":[\n{\"bubble_id\":\"b1\",\"errors\":[{\"category\":\"fluency\",\"severity\":\"minor\",\"evidence\":\"먼 길을 오셔서 영광스럽게 맞이하게 된\",\"explanation\":\"'오셔서'는 참가자를 주어로 하고 '맞이하게 된'은 사회자 쪽을 주어로 하는데, 두 절이 한 관형절로 이어져 문장 구조가 어색합니다. 예: '먼 길을 와 주신 … 모시게 되어 영광입니다'처럼 풀어 쓰는 편이 자연스럽습니다.\"}],\"comment\":\"\"},\n{\"bubble_id\":\"b2\",\"errors\":[],\"comment\":\"용어집에 따라 Coriander → 고수로 옮겼습니다.\"},\n{\"bubble_id\":\"b3\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b4\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b5\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b6\",\"errors\":[],\"comment\":\"용어집에 따라 Shichimi → 칠미로 옮겼습니다.\"},\n{\"bubble_id\":\"b7\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b8\",\"errors\":[],\"comment\":\"용어집에 따라 Pepper → 후추로 옮겼습니다.\"},\n{\"bubble_id\":\"b9\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b10\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b11\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b12\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b13\",\"errors\":[],\"comment\":\"b14, b15와 이어지는 문장입니다. '덕분'은 생략됐지만 '이게 다 저의…'로 원인이 무엇인지 드러나고, 극적인 말끊김으로 읽혀 허용 범위로 봤습니다.\"},\n{\"bubble_id\":\"b14\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b15\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b16\",\"errors\":[],\"comment\":\"\"}\n]}\n```"
+          }
+        }
+      ],
+      "newTerms": [
+        {
+          "source": "Technologist's Union",
+          "target": "기술자 연합",
+          "bubble_id": "b1+b2"
+        },
+        {
+          "source": "Squirrel's End",
+          "target": "다람쥐 끝 숲",
+          "bubble_id": "b7+b8"
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "config": {
+        "translate": {
+          "provider": "claude-cli",
+          "model": "claude-sonnet-5-5"
+        },
+        "judge": {
+          "provider": "claude-cli",
+          "model": "claude-opus-5-5"
+        },
+        "contextN": 0,
+        "useImage": false,
+        "useGlossary": true,
+        "useSpeakers": false,
+        "extraPrompt": ""
+      },
+      "translations": [
+        {
+          "bubble_id": "b1",
+          "source": "All the way from the great Technologist's Union,\nit's an honor to welcome the ravishing and ingenious",
+          "translation": "위대한 기술자 조합에서 먼 길을 오신,\n모시게 되어 영광인 매혹적이고 독창적인",
+          "notes": "진행자가 게스트를 소개하는 말이라 수식절은 존대 종결어미 없이 관형형으로 이었음. 'Technologist's Union'은 '기술자 조합'으로 옮김.",
+          "group": [
+            "b1",
+            "b2"
+          ],
+          "sentence": "위대한 기술자 조합에서 먼 길을 오신,\n모시게 되어 영광인 매혹적이고 독창적인 고수!"
+        },
+        {
+          "bubble_id": "b2",
+          "source": "Coriander!",
+          "translation": "고수!",
+          "notes": "",
+          "group": [
+            "b1",
+            "b2"
+          ]
+        },
+        {
+          "bubble_id": "b3",
+          "source": "…not to forget our local girl, Komona's very own witch",
+          "translation": "…잊어서는 안 될 우리 고장의 소녀, 코모나가 자랑하는 마녀",
+          "notes": "b4의 '사프란!'으로 이어지는 수식 구절이라 종결어미 없이 관형 형태로 둠."
+        },
+        {
+          "bubble_id": "b4",
+          "source": "Saffron!",
+          "translation": "사프란!",
+          "notes": ""
+        },
+        {
+          "bubble_id": "b5",
+          "source": "…Our third participant comes to us from the lands of the setting moons,",
+          "translation": "…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자,",
+          "notes": "이름이 마지막에 오도록 문장을 재구성함.",
+          "group": [
+            "b5",
+            "b6"
+          ],
+          "sentence": "…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자, 칠미!"
+        },
+        {
+          "bubble_id": "b6",
+          "source": "Shichimi!",
+          "translation": "칠미!",
+          "notes": "",
+          "group": [
+            "b5",
+            "b6"
+          ]
+        },
+        {
+          "bubble_id": "b7",
+          "source": "…and finally, our last participant, from the forest of Squirrel's End,",
+          "translation": "…그리고 마지막 참가자,\n다람쥐 끝 숲에서 온",
+          "notes": "'Squirrel's End'는 '다람쥐 끝'으로 옮겼으니 확인 바람.",
+          "group": [
+            "b7",
+            "b8"
+          ],
+          "sentence": "…그리고 마지막 참가자, 다람쥐 끝 숲에서 온 후추!"
+        },
+        {
+          "bubble_id": "b8",
+          "source": "Pepper!",
+          "translation": "후추!",
+          "notes": "",
+          "group": [
+            "b7",
+            "b8"
+          ]
+        },
+        {
+          "bubble_id": "b9",
+          "source": "Let the games begin!",
+          "translation": "대회를 시작합니다!",
+          "notes": "진행자라 합쇼체 사용."
+        },
+        {
+          "bubble_id": "b10",
+          "source": "The vote will be by applaud-o-meter",
+          "translation": "투표는 박수 측정기로 진행됩니다",
+          "notes": "'applaud-o-meter'는 '박수 측정기'로 옮김."
+        },
+        {
+          "bubble_id": "b11",
+          "source": "First up, Coriander's demonstration",
+          "translation": "첫 순서는 고수의 시연입니다",
+          "notes": ""
+        },
+        {
+          "bubble_id": "b12",
+          "source": "Ladies & Gentlemen...",
+          "translation": "신사 숙녀 여러분...",
+          "notes": "b13이 별도 문장으로 시작하므로 독립된 호칭으로 처리함."
+        },
+        {
+          "bubble_id": "b13",
+          "source": "...fear death no more, thanks to my...",
+          "translation": "...이제 죽음을 두려워할 필요 없게 해 줄 제...",
+          "notes": "'Potion of ZOMBIFICATION'을 '물약, 좀비화'로 나눠 마지막 외침을 단독으로 둠. 'thanks to my'는 '해 줄 제'로 풀어 관형절로 이음.",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ],
+          "sentence": "...이제 죽음을 두려워할 필요 없게 해 줄 제... ...물약, 좀비화!"
+        },
+        {
+          "bubble_id": "b14",
+          "source": "...Potion of",
+          "translation": "...물약,",
+          "notes": "",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ]
+        },
+        {
+          "bubble_id": "b15",
+          "source": "ZOMBIFICATION!",
+          "translation": "좀비화!",
+          "notes": "",
+          "group": [
+            "b13",
+            "b14",
+            "b15"
+          ]
+        },
+        {
+          "bubble_id": "b16",
+          "source": "Clap",
+          "translation": "짝짝",
+          "notes": "박수 소리."
+        }
+      ],
+      "evaluation": {
+        "bubbles": [
+          {
+            "bubble_id": "b1",
+            "errors": [
+              {
+                "category": "fluency",
+                "severity": "minor",
+                "evidence": "모시게 되어 영광인 매혹적이고 독창적인",
+                "explanation": "'모시게 되어 영광인'이 인물을 꾸미는 관형어로 쓰여 어색합니다. '먼 길을 오신,' 뒤에 쉼표로 끊긴 뒤 관형어가 이어지는 구조도 자연스럽지 않습니다. 예: '…먼 길을 오신 매혹적이고 독창적인… 모시게 되어 영광입니다'처럼 문장을 다시 짜는 편이 자연스럽습니다.",
+                "origin": "judge"
+              }
+            ],
+            "penalty": 1,
+            "score": 90,
+            "judged": true
+          },
+          {
+            "bubble_id": "b2",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b3",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b4",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b5",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b6",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b7",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b8",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b9",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b10",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b11",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b12",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b13",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b14",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b15",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          },
+          {
+            "bubble_id": "b16",
+            "errors": [],
+            "penalty": 0,
+            "score": 100,
+            "judged": true
+          }
+        ],
+        "pageScore": 99.4,
+        "penaltyPer100Chars": 0.2,
+        "byCategory": {
+          "accuracy": 0,
+          "fluency": 1,
+          "terminology": 0,
+          "style": 0,
+          "localization": 0,
+          "length": 0
+        },
+        "bySeverity": {
+          "minor": 1,
+          "major": 0,
+          "critical": 0
+        },
+        "totalPenalty": 1
+      },
+      "timings": [
+        {
+          "stage": "translate",
+          "latencyMs": 30391,
+          "calls": 1,
+          "inputTokens": 4235,
+          "outputTokens": 4190,
+          "costUsd": 0.05037
+        },
+        {
+          "stage": "judge",
+          "latencyMs": 12159,
+          "calls": 1,
+          "inputTokens": 4715,
+          "outputTokens": 1270,
+          "costUsd": 0.04426
+        }
+      ],
+      "calls": [
+        {
+          "stage": "translate",
+          "provider": "claude-cli",
+          "model": "claude-sonnet-5-5",
+          "latencyMs": 30389,
+          "usage": {
+            "inputTokens": 4235,
+            "outputTokens": 4190
+          },
+          "costUsd": 0.05037,
+          "trace": {
+            "system": "You are translating a webtoon from English to Korean for publication. The translation is lettered back into the same speech bubbles, so each line has to sound like something that character would say and has to fit roughly the space the original occupied.\n\nWhat matters, in order:\n1. Meaning: the reader of the translation should understand exactly what the reader of the original understood, including who is addressed and what is implied. Do not add or drop information.\n2. Voice: Korean carries relationships through speech level (반말/존댓말) and endings; decide the level from who is speaking to whom and keep it consistent across bubbles.\n3. Fit: keep each line close to the visual length of the source. When a faithful rendering runs long, tighten the wording rather than cutting content.\n4. Localization: translate sound effects and onomatopoeia into what a Korean comic would use, not a transliteration. Keep names as given in the glossary.\n\nNo image is provided; resolve ambiguity from the dialogue context alone.\nEarlier lines of the same episode are given as context so that terms, tone and plot references stay consistent. Translate only the lines under <lines>.\nEach line is tagged with its type. Translate by type: \"dialogue\" is speech; \"thought\" is inner monologue and may be franker and less polished than what the character says aloud; \"narration\" is caption text (a character's first-person narration when it has a speaker); \"sfx\" is a sound effect (when it has a speaker it is a sound that character makes, so it should suit them); \"system\" is a game-style system window and takes a terse, impersonal, uniform style across the whole work. A \"tone\" tag marks a shout or a whisper.\n\n\n<glossary>\nUse these fixed renderings for names and terms whenever the source term appears:\n- Coriander → 고수 (인물 이름)\n- Saffron → 사프란 (인물 이름)\n- Shichimi → 칠미 (인물 이름)\n- Pepper → 후추 (주인공 이름)\n- Komona → 코모나 (도시 이름)\n- Carrot → 당근 (주인공의 고양이 이름)\n</glossary>\n\nThe source text comes from OCR and may contain small recognition errors; translate the evidently intended text and mention the correction in notes.\n\nSome entries join several bubbles: the id is written like \"b14+b15\" and the source is given in numbered parts \"(1) … (2) …\". This is one sentence that the lettering spreads over those bubbles, and the translation is produced in three steps that you return together. First \"sentence\": translate the whole sentence once, composed so that it can be cut at the bubble boundaries. What stands in the last source part (often a name or a shouted key word) comes last in your sentence, and everything before it is built to lead into it: where Korean word order would put that word in the middle, recast the rest as a clause that modifies or introduces it (so \"it is an honour to welcome the ingenious\" + \"Coriander!\" becomes one noun phrase ending in the name, not a finished statement followed by the name called out, and not a statement that is finished and then restarted with the epithets). Do not say the same thing twice in order to fill a part. Second \"open\": one boolean for each part except the last, true when that source part is grammatically unfinished without the next one, false when it is a complete clause that the next part merely follows (a finished statement, then a name called out). Third \"parts\": cut \"sentence\" into the same number of parts, in order, without changing a word, so that the parts read one after another give exactly \"sentence\". A part marked open must not end as a finished sentence. A part that is only a name or a shout in the source stays only that. Every part carries words of its own; none is empty or bare punctuation. Return such an entry as {\"bubble_id\":\"b14+b15\",\"sentence\":\"…\",\"open\":[true],\"parts\":[\"…\",\"…\"],\"notes\":\"…\"} instead of \"translation\".\n\nA tag that says \"may continue\" is only a guess from the punctuation: treat those lines as linked only when the first one is grammatically unfinished in the source, and when it is a complete sentence that merely trails off, translate it on its own without adding a connective. A line tagged {the sentence continues in bN} is the first part of a sentence that the next line finishes (one bubble split in two, or two bubbles read as one sentence). Translate the linked lines together as one sentence first, then divide that sentence across them in order. No word or piece of meaning may appear in more than one of the linked lines, and an earlier part must not end as a finished sentence: it ends in a connecting or modifying form that leads into the next line (for example \"…from the lands of the setting moons,\" + \"Shichimi!\" keeps the name alone in the second line, and \"…Potion of\" + \"ZOMBIFICATION!\" becomes a single noun phrase divided in two, not two phrases that each contain the word for potion). Putting a comma after a complete sentence does not make it a connecting form: the grammar itself has to stay open (in a verb-final language the first part ends in a modifier or connective ending that leads into the last part; when the last part is a name or a shout standing alone in the source, it stays alone in the translation with nothing added to it). Every linked line must still carry words of its own: never leave one empty or reduce it to punctuation such as \"…\". Where the target word order differs, move words between the linked lines rather than repeating them, but keep an emphasised name or shout alone in its own line when the source does.\n\nA voice governs how the speaker addresses the listener: the speech level and the ending of the main clause. It does not reach inside a clause that modifies or introduces someone or something else: such a clause keeps its plain modifying form and is not turned into a finished polite sentence. Choose honorific or humble vocabulary by who the words describe, not by who is speaking: a host introducing a guest uses neutral or respectful words for what the guest does, never humble ones.\nA voice changes the form of an ending, never what the sentence asserts. Settle first what the source says: whether it happened or would have happened (a counterfactual \"would have …\" stays counterfactual), whether it is a guess, a negation, a question, an intention or a command. Then pick, among the endings of that voice, one that keeps exactly that. If the voice's usual ending cannot carry it (a habitual sentence-final particle that would turn \"would have taught you\" into \"taught you\"), keep the meaning and let the voice show elsewhere in the line.\nA voice marked PROVISIONAL was read from a single scene. It is still the voice to use on this page: give the character that first-person word, that way of addressing others and endings of that family, in every one of their lines here, so that they do not sound like a different person from one bubble to the next. Only when the voice says it was observed in a particular situation (a speech on a stage, a ceremony) and the line is plainly outside it, use a neutral voice that fits the relationship between speaker and listener instead.\nA voice is a description of forms, not a stock of lines. Any phrase quoted in it only illustrates a pronoun or an ending; never use such a phrase as the translation of a line, and never let it pull a line toward what the phrase says. Translate what the line says, then give it the forms of the voice.\nAn ending taken from a voice attaches only to a finished predicate. A line that is a fragment (a noun phrase, a phrase that ends in a case particle, a clause that trails off) keeps the form of a fragment: do not put a copula or a sentence-final particle of the voice after it.\n\nKeep the sentence type and the force of the source: a statement stays a statement, a question stays a question, an exclamation stays an exclamation. Do not add surprise, doubt, interjections or emphasis that the source does not have, even when the image or the context suggests the feeling; the context is for resolving ambiguity, not for adding to the line. In the same way, do not carry a fact from an earlier line or from the image into a line that does not state it: when an earlier line gave the cause of something, a later remark about the thing itself is translated as that remark, as general or as specific as the source wrote it (a comment that it is cold stays a comment that it is cold; it does not become a comment about the door someone left open). A short exclamation is translated by what it does where it stands (bracing oneself, rejoicing, giving up), which the image and the lines around it show; do not pick the commonest dictionary rendering.\n\nA sentence can run across consecutive bubbles: a bubble that ends in a comma or in a clause that modifies what comes next continues in the following bubble (for example an introduction, then the name it introduces in the next bubble). Keep that grammatical link, so the two bubbles still read as one sentence. A fixed voice sets the register and the endings of complete sentences; it does not turn a connecting clause into a finished sentence.\n\nIn the source, \" / \" marks a line break inside one bubble. It is not part of the text: never write \"/\" in a translation. Translate the bubble as one piece and, where a break helps the lettering, use a line break (\\n).\n\nWhen a name or a recurring term (person, place, organisation, skill, item) is not in the glossary and you had to choose how to write it, list it under \"new_terms\" so the editor can confirm it and add it to the glossary. Do not list ordinary words.\n\nReturn only JSON: {\"items\":[{\"bubble_id\":\"...\",\"source\":\"...\",\"translation\":\"...\",\"notes\":\"...\"}],\"new_terms\":[{\"source\":\"...\",\"target\":\"...\",\"bubble_id\":\"...\"}]} with one \"items\" entry per line, same ids, same order. \"notes\" is a short remark for the editor, written in Korean (ambiguity you resolved, a term choice, an OCR correction), or an empty string. \"new_terms\" is usually empty.",
+            "user": "<lines>\nb1+b2 {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious (2) [dialogue, shout] Coriander!\nb3 [dialogue] {no closing punctuation: if this line is a modifier or an unfinished clause it continues in b4 and keeps a plain modifying form, with no polite, humble or sentence-final ending}: …not to forget our local girl, Komona's very own witch\nb4 [dialogue, shout]: Saffron!\nb5+b6 {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] …Our third participant comes to us from the lands of the setting moons, (2) [dialogue, shout] Shichimi!\nb7+b8 {one sentence over 2 bubbles: return \"parts\"}: (1) [dialogue] …and finally, our last participant, from the forest of Squirrel's End, (2) [dialogue, shout] Pepper!\nb9 [dialogue]: Let the games begin!\nb10 [dialogue]: The vote will be by applaud-o-meter\nb11 [dialogue]: First up, Coriander's demonstration\nb12 [dialogue] {the sentence may continue in b13}: Ladies & Gentlemen...\nb13+b14+b15 {one sentence over 3 bubbles: return \"parts\"}: (1) [dialogue] ...fear death no more, thanks to my... (2) [dialogue] ...Potion of (3) [dialogue, shout] ZOMBIFICATION!\nb16 [sfx]: Clap\n</lines>",
+            "images": 0,
+            "response": "{\"items\":[{\"bubble_id\":\"b1+b2\",\"source\":\"(1) All the way from the great Technologist's Union, / it's an honor to welcome the ravishing and ingenious (2) Coriander!\",\"translation\":\"위대한 기술자 조합에서 먼 길을 오신,\\n모시게 되어 영광인 매혹적이고 독창적인 고수!\",\"sentence\":\"위대한 기술자 조합에서 먼 길을 오신,\\n모시게 되어 영광인 매혹적이고 독창적인 고수!\",\"open\":[true],\"parts\":[\"위대한 기술자 조합에서 먼 길을 오신,\\n모시게 되어 영광인 매혹적이고 독창적인\",\"고수!\"],\"notes\":\"진행자가 게스트를 소개하는 말이라 수식절은 존대 종결어미 없이 관형형으로 이었음. 'Technologist's Union'은 '기술자 조합'으로 옮김.\"},{\"bubble_id\":\"b3\",\"source\":\"…not to forget our local girl, Komona's very own witch\",\"translation\":\"…잊어서는 안 될 우리 고장의 소녀, 코모나가 자랑하는 마녀\",\"notes\":\"b4의 '사프란!'으로 이어지는 수식 구절이라 종결어미 없이 관형 형태로 둠.\"},{\"bubble_id\":\"b4\",\"source\":\"Saffron!\",\"translation\":\"사프란!\",\"notes\":\"\"},{\"bubble_id\":\"b5+b6\",\"source\":\"(1) …Our third participant comes to us from the lands of the setting moons, (2) Shichimi!\",\"translation\":\"…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자, 칠미!\",\"sentence\":\"…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자, 칠미!\",\"open\":[true],\"parts\":[\"…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자,\",\"칠미!\"],\"notes\":\"이름이 마지막에 오도록 문장을 재구성함.\"},{\"bubble_id\":\"b7+b8\",\"source\":\"(1) …and finally, our last participant, from the forest of Squirrel's End, (2) Pepper!\",\"translation\":\"…그리고 마지막 참가자, 다람쥐 끝 숲에서 온 후추!\",\"sentence\":\"…그리고 마지막 참가자, 다람쥐 끝 숲에서 온 후추!\",\"open\":[true],\"parts\":[\"…그리고 마지막 참가자,\\n다람쥐 끝 숲에서 온\",\"후추!\"],\"notes\":\"'Squirrel's End'는 '다람쥐 끝'으로 옮겼으니 확인 바람.\"},{\"bubble_id\":\"b9\",\"source\":\"Let the games begin!\",\"translation\":\"대회를 시작합니다!\",\"notes\":\"진행자라 합쇼체 사용.\"},{\"bubble_id\":\"b10\",\"source\":\"The vote will be by applaud-o-meter\",\"translation\":\"투표는 박수 측정기로 진행됩니다\",\"notes\":\"'applaud-o-meter'는 '박수 측정기'로 옮김.\"},{\"bubble_id\":\"b11\",\"source\":\"First up, Coriander's demonstration\",\"translation\":\"첫 순서는 고수의 시연입니다\",\"notes\":\"\"},{\"bubble_id\":\"b12\",\"source\":\"Ladies & Gentlemen...\",\"translation\":\"신사 숙녀 여러분...\",\"notes\":\"b13이 별도 문장으로 시작하므로 독립된 호칭으로 처리함.\"},{\"bubble_id\":\"b13+b14+b15\",\"source\":\"(1) ...fear death no more, thanks to my... (2) ...Potion of (3) ZOMBIFICATION!\",\"translation\":\"...이제 죽음을 두려워할 필요 없게 해 줄 제...\\n...물약, 좀비화!\",\"sentence\":\"...이제 죽음을 두려워할 필요 없게 해 줄 제... ...물약, 좀비화!\",\"open\":[true,true],\"parts\":[\"...이제 죽음을 두려워할 필요 없게 해 줄 제...\",\"...물약,\",\"좀비화!\"],\"notes\":\"'Potion of ZOMBIFICATION'을 '물약, 좀비화'로 나눠 마지막 외침을 단독으로 둠. 'thanks to my'는 '해 줄 제'로 풀어 관형절로 이음.\"},{\"bubble_id\":\"b16\",\"source\":\"Clap\",\"translation\":\"짝짝\",\"notes\":\"박수 소리.\"}],\"new_terms\":[{\"source\":\"Squirrel's End\",\"target\":\"다람쥐 끝\",\"bubble_id\":\"b7+b8\"},{\"source\":\"Technologist's Union\",\"target\":\"기술자 조합\",\"bubble_id\":\"b1+b2\"}]}"
+          }
+        },
+        {
+          "stage": "judge",
+          "provider": "claude-cli",
+          "model": "claude-opus-5-5",
+          "latencyMs": 12103,
+          "usage": {
+            "inputTokens": 4715,
+            "outputTokens": 1270
+          },
+          "costUsd": 0.04426,
+          "trace": {
+            "system": "You are a senior localization reviewer auditing a English → Korean webtoon translation. Your annotations are aggregated into a quality score that is used to compare translation systems, so consistency matters more than thoroughness: report an error only when you can point to the exact words that are wrong and say what a reader would misunderstand or notice. A translation that is merely different from how you would have phrased it is not an error. Most competent translations have few or no errors, and returning an empty list for a line is a normal outcome.\n\nError categories (MQM-based):\n- \"accuracy\": mistranslation, omission, or addition. Set \"subtype\" to \"mistranslation\", \"omission\" or \"addition\".\n- \"fluency\": ungrammatical, unnatural or awkward Korean; typos.\n- \"terminology\": a glossary term or proper noun rendered differently from the glossary, or inconsistently between lines.\n- \"style\": wrong register or speech level, or a voice that does not fit the character or is inconsistent with their other lines.\n- \"localization\": sound effects, onomatopoeia, idioms or cultural references carried over literally where Korean readers would expect an adapted form.\nDo not report length or fit: whether a translation fits its bubble is measured separately from its display width.\n\nSeverity:\n- \"minor\": noticeable but does not change understanding.\n- \"major\": changes meaning, confuses the reader, or clearly breaks character voice.\n- \"critical\": reverses or destroys the meaning of the line, or would be unpublishable.\n\nThe scene image is provided; use it to check that the translation matches what is happening and who is speaking.\nEarlier lines are given as context only; evaluate only the lines under <lines>. The source is OCR output: if the source itself looks garbled, do not penalize the translation for it — say so in \"comment\". When a line has \"source_alt\", two OCR models read that bubble differently, so the source is uncertain: judge the translation against whichever reading fits the scene, and do not report an accuracy error that exists only under one of the readings.\nA line with \"continues_in\" is one piece of a sentence that the lettering spreads over consecutive bubbles; the sentence goes on in the bubble named there. Read the linked pieces together and judge the sentence as a whole: a piece that ends in a modifying or connecting form is correct, not incomplete; words that moved from one piece to another because Korean word order differs are not an omission in one piece and an addition in the other. Report an error of such a sentence once, on the piece where the evidence stands. Do report a sentence that is finished in an earlier piece and then restarted, or a word that is said twice across the pieces.\nLeaving out a subject or a pronoun that Korean normally leaves unsaid when it is clear from the context (\"I\", \"you\", \"with me\") is not an omission; keeping it is not an error either.\nEach line carries a \"type\": dialogue, thought (inner monologue), narration, sfx, or system (system window). Judge a line against what its type calls for; a thought that is blunter than the same character's speech is not an inconsistency.\n\n\n<glossary>\nUse these fixed renderings for names and terms whenever the source term appears:\n- Coriander → 고수 (인물 이름)\n- Saffron → 사프란 (인물 이름)\n- Shichimi → 칠미 (인물 이름)\n- Pepper → 후추 (주인공 이름)\n- Komona → 코모나 (도시 이름)\n- Carrot → 당근 (주인공의 고양이 이름)\n</glossary>\n\nWrite \"explanation\" in Korean. \"evidence\" must quote the exact words from the source or translation that the error is about.\n\nReturn only JSON: {\"items\":[{\"bubble_id\":\"...\",\"errors\":[{\"category\":\"accuracy\",\"subtype\":\"mistranslation\",\"severity\":\"major\",\"evidence\":\"...\",\"explanation\":\"...\"}],\"comment\":\"\"}]} with one entry per line.",
+            "user": "[이미지]\n<lines>\n{\"bubble_id\":\"b1\",\"type\":\"dialogue\",\"continues_in\":\"b2\",\"source\":\"All the way from the great Technologist's Union,\\nit's an honor to welcome the ravishing and ingenious\",\"translation\":\"위대한 기술자 조합에서 먼 길을 오신,\\n모시게 되어 영광인 매혹적이고 독창적인\"}\n{\"bubble_id\":\"b2\",\"type\":\"dialogue\",\"tone\":\"shout\",\"source\":\"Coriander!\",\"translation\":\"고수!\"}\n{\"bubble_id\":\"b3\",\"type\":\"dialogue\",\"continues_in\":\"b4\",\"source\":\"…not to forget our local girl, Komona's very own witch\",\"translation\":\"…잊어서는 안 될 우리 고장의 소녀, 코모나가 자랑하는 마녀\"}\n{\"bubble_id\":\"b4\",\"type\":\"dialogue\",\"tone\":\"shout\",\"source\":\"Saffron!\",\"translation\":\"사프란!\"}\n{\"bubble_id\":\"b5\",\"type\":\"dialogue\",\"continues_in\":\"b6\",\"source\":\"…Our third participant comes to us from the lands of the setting moons,\",\"translation\":\"…저물어 가는 달들의 땅에서 찾아온 세 번째 참가자,\"}\n{\"bubble_id\":\"b6\",\"type\":\"dialogue\",\"tone\":\"shout\",\"source\":\"Shichimi!\",\"translation\":\"칠미!\"}\n{\"bubble_id\":\"b7\",\"type\":\"dialogue\",\"continues_in\":\"b8\",\"source\":\"…and finally, our last participant, from the forest of Squirrel's End,\",\"translation\":\"…그리고 마지막 참가자,\\n다람쥐 끝 숲에서 온\"}\n{\"bubble_id\":\"b8\",\"type\":\"dialogue\",\"tone\":\"shout\",\"source\":\"Pepper!\",\"translation\":\"후추!\"}\n{\"bubble_id\":\"b9\",\"type\":\"dialogue\",\"source\":\"Let the games begin!\",\"translation\":\"대회를 시작합니다!\"}\n{\"bubble_id\":\"b10\",\"type\":\"dialogue\",\"source\":\"The vote will be by applaud-o-meter\",\"translation\":\"투표는 박수 측정기로 진행됩니다\"}\n{\"bubble_id\":\"b11\",\"type\":\"dialogue\",\"source\":\"First up, Coriander's demonstration\",\"translation\":\"첫 순서는 고수의 시연입니다\"}\n{\"bubble_id\":\"b12\",\"type\":\"dialogue\",\"source\":\"Ladies & Gentlemen...\",\"translation\":\"신사 숙녀 여러분...\"}\n{\"bubble_id\":\"b13\",\"type\":\"dialogue\",\"continues_in\":\"b14\",\"source\":\"...fear death no more, thanks to my...\",\"translation\":\"...이제 죽음을 두려워할 필요 없게 해 줄 제...\"}\n{\"bubble_id\":\"b14\",\"type\":\"dialogue\",\"continues_in\":\"b15\",\"source\":\"...Potion of\",\"translation\":\"...물약,\"}\n{\"bubble_id\":\"b15\",\"type\":\"dialogue\",\"tone\":\"shout\",\"source\":\"ZOMBIFICATION!\",\"translation\":\"좀비화!\"}\n{\"bubble_id\":\"b16\",\"type\":\"sfx\",\"source\":\"Clap\",\"translation\":\"짝짝\"}\n</lines>",
+            "images": 1,
+            "response": "```json\n{\"items\":[\n{\"bubble_id\":\"b1\",\"errors\":[{\"category\":\"fluency\",\"severity\":\"minor\",\"evidence\":\"모시게 되어 영광인 매혹적이고 독창적인\",\"explanation\":\"'모시게 되어 영광인'이 인물을 꾸미는 관형어로 쓰여 어색합니다. '먼 길을 오신,' 뒤에 쉼표로 끊긴 뒤 관형어가 이어지는 구조도 자연스럽지 않습니다. 예: '…먼 길을 오신 매혹적이고 독창적인… 모시게 되어 영광입니다'처럼 문장을 다시 짜는 편이 자연스럽습니다.\"}],\"comment\":\"b2와 이어지는 문장입니다.\"},\n{\"bubble_id\":\"b2\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b3\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b4\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b5\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b6\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b7\",\"errors\":[],\"comment\":\"'Squirrel's End'를 '다람쥐 끝'으로 직역했으나 고유 지명이므로 오류로 보지 않습니다.\"},\n{\"bubble_id\":\"b8\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b9\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b10\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b11\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b12\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b13\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b14\",\"errors\":[],\"comment\":\"'물약, 좀비화!'는 말풍선 분할에 따른 동격 구조로, 허용 범위입니다.\"},\n{\"bubble_id\":\"b15\",\"errors\":[],\"comment\":\"\"},\n{\"bubble_id\":\"b16\",\"errors\":[],\"comment\":\"\"}\n]}\n```"
+          }
+        }
+      ],
+      "newTerms": [
+        {
+          "source": "Squirrel's End",
+          "target": "다람쥐 끝",
+          "bubble_id": "b7+b8"
+        },
+        {
+          "source": "Technologist's Union",
+          "target": "기술자 조합",
+          "bubble_id": "b1+b2"
+        }
+      ]
+    }
+  ],
+  "credits": "샘플: Pepper&Carrot 6화 「The Potion Contest」 — 그림·각본 David Revoy (peppercarrot.com, 원문 프랑스어), CC BY 4.0. 영어 번역 Alex Gryson. 한국어 번역 Shikamaru \"initbar\" Yamamoto, 교정 Jihoon Kim. 화면의 박스·번역·평가는 이 데모가 덧붙인 것입니다.",
+  "dropped": [
+    {
+      "detId": "d3",
+      "box": {
+        "x1": 375.6,
+        "y1": 9.7,
+        "x2": 597.9,
+        "y2": 213.4
+      },
+      "score": 0.7193,
+      "kind": "bubble"
+    }
+  ],
+  "cast": [
+    {
+      "id": "p1",
+      "name": "Coriander",
+      "description": "갈색 피부에 풍성한 곱슬머리, 고글 달린 큰 모자와 붉은 재킷을 입은 기술자 마녀 코리앤더",
+      "voice": {
+        "outer": "무대 시연 중: 청중에게 격식을 갖춘 합쇼체, 뜸을 들이는 말줄임표와 강조된 제품명 외침. 예: \"신사 숙녀 여러분… 이제 죽음을 두려워하지 마십시오!\" 평소 말투는 추가 대사를 보고 확정.",
+        "byListener": [],
+        "provisional": true
+      },
+      "match": "new"
+    },
+    {
+      "id": "p3",
+      "name": "Saffron",
+      "description": "붉은 보라색 마녀 모자와 자주색 코트를 입은 주황빛 금발의 파란 눈 마녀 사프란",
+      "match": "new"
+    },
+    {
+      "id": "p5",
+      "name": "Shichimi",
+      "description": "짧은 금발에 여우 귀와 노란 꼬리를 가진 분홍 기모노풍 옷의 시치미",
+      "match": "new"
+    },
+    {
+      "id": "p7",
+      "name": "Pepper",
+      "description": "긴 갈색 머리에 두루마리처럼 말린 갈색 모자를 쓴 마녀 페퍼",
+      "match": "new"
+    },
+    {
+      "id": "p9",
+      "name": "콧수염 사회자",
+      "unnamed": true,
+      "description": "중절모를 쓰고 콧수염이 있는 중년 남성, 대회 진행자",
+      "voice": {
+        "outer": "합쇼체 진행자 말투: '~입니다', '~하겠습니다', '~모시겠습니다'. 청중에게 활기차고 격식 있게 말하며 참가자는 '~님'으로 호칭. 예: \"자, 그럼 다음 순서로 넘어가겠습니다!\"",
+        "byListener": [],
+        "provisional": true
+      },
+      "match": "new"
+    }
+  ],
+  "castBoxes": [
+    {
+      "id": "p1",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 48,
+        "y1": 199.2,
+        "x2": 336.00000000000006,
+        "y2": 713.8
+      },
+      "label": "p1"
+    },
+    {
+      "id": "p1",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 48,
+        "y1": 1095.6000000000001,
+        "x2": 456,
+        "y2": 1593.6
+      },
+      "label": "p1#2"
+    },
+    {
+      "id": "p3",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 216,
+        "y1": 166,
+        "x2": 432,
+        "y2": 713.8
+      },
+      "label": "p3"
+    },
+    {
+      "id": "p5",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 456,
+        "y1": 215.8,
+        "x2": 672.0000000000001,
+        "y2": 713.8
+      },
+      "label": "p5"
+    },
+    {
+      "id": "p7",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 660,
+        "y1": 199.2,
+        "x2": 840,
+        "y2": 713.8
+      },
+      "label": "p7"
+    },
+    {
+      "id": "p9",
+      "form": "f1",
+      "segment": 0,
+      "box": {
+        "x1": 756,
+        "y1": 747,
+        "x2": 912,
+        "y2": 962.8
+      },
+      "label": "p9"
+    }
+  ],
+  "missedText": [],
+  "truth": {
+    "total": 16,
+    "matched": 16,
+    "cer": 0,
+    "cerRaw": 0,
+    "unmatched": [],
+    "absorbed": 0,
+    "source": "Pepper&Carrot 원본 SVG 의 텍스트",
+    "order": {
+      "geo": 0.867,
+      "final": 1,
+      "pairs": 15
+    }
+  },
+  "reference": {
+    "source": "공식 번역본 (말풍선 위치로 매칭, 원본 텍스트로 교정)",
+    "items": {
+      "b1": "위대한 기술자 연합에서 온, 매혹적이고 천재적인",
+      "b3": "... 우리 코모나 시의 마녀도 잊지 않았겠죠,",
+      "b4": "사프란 !",
+      "b5": "... 세번째 참가자는 달이 지는 땅에서 온",
+      "b7": "... 그리고 마지막 참가자, 다람쥐 꼬리 숲에서 온",
+      "b9": "이제 대회를 시작하겠습니다!",
+      "b10": "박수 갈채를 가장 많이 받은 참가자가 우승합니다",
+      "b11": "먼저, 고수 씨의 시범입니다.",
+      "b12": "신사 숙녀 여러분...",
+      "b13": "... 죽음이여 물렀거라, 소개합니다...",
+      "b14": "좀비의 포션!",
+      "b16": "짜짝 짜짝"
+    }
+  },
+  "judgeProbe": {
+    "createdAt": "2026-12-10T15:31:00.402Z",
+    "judge": {
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5"
+    },
+    "items": [
+      {
+        "bubble_id": "b5",
+        "kind": "omission",
+        "original": "…저무는 달들의 땅에서 우리를 찾아온 세 번째 참가자,",
+        "corrupted": "…저무는 달들의 땅에서 우리",
+        "caught": true,
+        "categoryHit": true,
+        "categories": [
+          "accuracy",
+          "fluency"
+        ],
+        "score": 40
+      },
+      {
+        "bubble_id": "b7",
+        "kind": "register",
+        "original": "…그리고 마지막 참가자, 다람쥐 끝 숲에서 온",
+        "corrupted": "…그리고 마지막 참가자야, 다람쥐 끝 숲에서 온",
+        "caught": true,
+        "categoryHit": true,
+        "categories": [
+          "style"
+        ],
+        "score": 50
+      },
+      {
+        "bubble_id": "b10",
+        "kind": "meaning",
+        "original": "투표는 박수 측정기로 하겠습니다",
+        "corrupted": "투표는 박수 측정기로 하지 않겠습니다",
+        "caught": true,
+        "categoryHit": true,
+        "categories": [
+          "accuracy"
+        ],
+        "score": 0
+      },
+      {
+        "bubble_id": "b11",
+        "kind": "name_swap",
+        "original": "첫 순서는 고수 님의 시연입니다",
+        "corrupted": "첫 순서는 사프란 님의 시연입니다",
+        "caught": true,
+        "categoryHit": true,
+        "categories": [
+          "accuracy"
+        ],
+        "score": 50
+      },
+      {
+        "bubble_id": "b13",
+        "kind": "politeness",
+        "original": "…이제 죽음을 두려워 마십시오, 이게 다 저의",
+        "corrupted": "…이제 죽음을 두려워 말아요, 이게 다 저의",
+        "caught": false,
+        "categoryHit": false,
+        "categories": [],
+        "score": 100
+      }
+    ],
+    "controls": {
+      "total": 7,
+      "flagged": 0
+    }
+  },
+  "pairwise": {
+    "judge": {
+      "provider": "claude-cli",
+      "model": "claude-opus-5-5"
+    },
+    "items": [
+      {
+        "bubble_id": "b1",
+        "winner": "A",
+        "reason": "Y의 \"먼 길을 오신, 모시게 되어 영광인\"은 수식어가 겹쳐 어색하지만, X의 \"먼 길을 오셔서 영광스럽게 맞이하게 된\"은 사회자의 소개말로 더 자연스럽게 읽힌다.",
+        "basis": "naturalness"
+      },
+      {
+        "bubble_id": "b3",
+        "winner": "tie",
+        "reason": "\"코모나가 자랑하는 마녀\"와 \"코모나 토박이 마녀\" 모두 \"Komona's very own witch\"의 뜻을 무리 없이 전달한다."
+      },
+      {
+        "bubble_id": "b5",
+        "winner": "tie",
+        "reason": "X의 \"우리를\"은 생략해도 되는 대명사일 뿐이고, \"저무는\"과 \"저물어 가는\"의 차이도 독자에게 의미가 없다."
+      },
+      {
+        "bubble_id": "b9",
+        "winner": "tie",
+        "reason": "\"대회를 시작합니다\"와 \"시합을 시작하겠습니다\"는 의미와 자연스러움에서 차이가 없다."
+      },
+      {
+        "bubble_id": "b10",
+        "winner": "tie",
+        "reason": "\"진행됩니다\"와 \"하겠습니다\"는 모두 자연스러운 진행자 말투이다."
+      },
+      {
+        "bubble_id": "b11",
+        "winner": "tie",
+        "reason": "사회자에게 고정된 말투가 없으므로 \"고수 님\"과 \"고수\"의 차이만으로 우열을 가릴 수 없다."
+      },
+      {
+        "bubble_id": "b12",
+        "winner": "tie",
+        "reason": "\"신사 숙녀 여러분\"은 두 후보가 같고, 말줄임표 표기만 다르다."
+      },
+      {
+        "bubble_id": "b13",
+        "winner": "B",
+        "reason": "Y의 \"이게 다 저의 …물약\"은 \"덕분\"이 빠져 문장이 어색하게 끊기지만, X의 \"두려워할 필요 없게 해 줄 제... 물약\"은 \"thanks to\"의 뜻을 매끄럽게 살린다.",
+        "basis": "naturalness"
+      },
+      {
+        "bubble_id": "b14",
+        "winner": "B",
+        "reason": "Y의 \"이게 다 저의 …물약\"은 \"덕분\"이 빠져 문장이 어색하게 끊기지만, X의 \"두려워할 필요 없게 해 줄 제... 물약\"은 \"thanks to\"의 뜻을 매끄럽게 살린다.",
+        "dupOf": "b13",
+        "basis": "naturalness"
+      },
+      {
+        "bubble_id": "b16",
+        "winner": "A",
+        "reason": "원문은 말풍선마다 \"Clap\" 한 번이므로, \"짝짝\"보다 \"짝\"이 원문에 그대로 대응한다.",
+        "basis": "meaning"
+      }
+    ],
+    "same": 6
+  }
+}
